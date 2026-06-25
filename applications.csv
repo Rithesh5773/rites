@@ -1,0 +1,501 @@
+application_id,applicant_id,product,source,loan_amount_requested,application_date,docs_submitted,credit_checked,status,approved_amount,rejection_reason,tat_days,bank_assigned,application_hour,time_on_website_minutes,loan_tenure_requested
+APP0001,A0001,Business Loan,Google Ads,347000,2025-04-05,1,1,Approved,312000.0,,-2.0,Kotak,14,5,24
+APP0002,A0002,Credit Card,Google Ads,230000,2025-11-23,1,0,Pending,,,,,11,11,0
+APP0003,A0003,Business Loan,Direct Sales,295000,2025-07-24,1,1,Approved,251000.0,,8.0,Kotak,10,8,49
+APP0004,A0004,Credit Card,Google Ads,521000,2025-11-07,1,1,Approved,479000.0,,-2.0,IndusInd,11,11,0
+APP0005,A0005,Personal Loan,Facebook Ads,203000,2025-12-17,1,1,Rejected,,Insufficient Income,3.0,,23,20,12
+APP0006,A0006,Credit Card,Organic,165000,2025-01-09,1,1,Approved,156000.0,,5.0,SBI,11,15,0
+APP0007,A0007,Business Loan,Google Ads,998000,2025-08-17,1,1,Approved,839000.0,,6.0,Kotak,13,11,29
+APP0008,A0008,Home Loan,Facebook Ads,135000,2025-03-07,1,1,Rejected,,Low CIBIL,13.0,,22,26,285
+APP0009,A0009,Education Loan,Partner Referral,639000,2025-09-22,1,1,Approved,543000.0,,6.0,Axis,14,12,93
+APP0010,A0010,Personal Loan,Organic,57000,2025-11-27,1,1,Rejected,,Incomplete Documents,3.0,,22,34,25
+APP0011,A0011,Business Loan,Direct Sales,551000,2025-05-20,1,1,Rejected,,High Obligations,8.0,,12,45,78
+APP0012,A0012,Personal Loan,Google Ads,217000,2025-01-21,1,1,Rejected,,Insufficient Income,4.0,,14,16,12
+APP0013,A0013,Personal Loan,Google Ads,316000,2025-06-23,1,1,Rejected,,Incomplete Documents,4.0,,17,26,29
+APP0014,A0014,Business Loan,Organic,195000,2025-02-04,1,1,Approved,165000.0,,9.0,ICICI,10,11,74
+APP0015,A0015,Personal Loan,Google Ads,182000,2025-03-07,0,0,Incomplete,,,,,21,47,40
+APP0016,A0016,Home Loan,Google Ads,288000,2025-05-04,1,1,Rejected,,Incomplete Documents,15.0,,13,21,256
+APP0017,A0017,Home Loan,Google Ads,324000,2025-05-01,0,0,Incomplete,,,,,13,56,128
+APP0018,A0018,Business Loan,Organic,155000,2025-07-11,1,1,Rejected,,Low CIBIL,10.0,,17,12,70
+APP0019,A0019,Credit Card,Google Ads,372000,2025-09-03,1,1,Rejected,,High Obligations,5.0,,10,33,0
+APP0020,A0020,Personal Loan,Organic,310000,2025-08-08,1,1,Rejected,,Policy Decline,3.0,,17,37,22
+APP0021,A0021,Personal Loan,Facebook Ads,509000,2025-12-24,1,1,Approved,404000.0,,-2.0,ICICI,23,12,43
+APP0022,A0022,Personal Loan,Partner Referral,150000,2025-05-15,1,1,Rejected,,Incomplete Documents,6.0,,12,17,27
+APP0023,A0023,Credit Card,Organic,126000,2025-05-03,1,1,Rejected,,Low CIBIL,5.0,,22,12,0
+APP0024,A0024,Business Loan,Direct Sales,526000,2025-09-05,1,1,Rejected,,Low CIBIL,6.0,,13,39,75
+APP0025,A0025,Home Loan,Google Ads,90000,2025-11-27,1,1,Approved,82000.0,,-2.0,IndusInd,19,4,173
+APP0026,A0026,Credit Card,Google Ads,593000,2025-07-11,0,0,Incomplete,,,,,15,47,0
+APP0027,A0027,Home Loan,Google Ads,332000,2025-04-22,1,1,Approved,310000.0,,12.0,HDFC,14,10,233
+APP0028,A0028,Credit Card,Partner Referral,233000,2025-12-25,1,1,Approved,179000.0,,5.0,Kotak,11,4,0
+APP0029,A0029,Home Loan,Google Ads,361000,2025-01-04,1,1,Rejected,,Insufficient Income,13.0,,8,17,232
+APP0030,A0030,Business Loan,Google Ads,524000,2025-09-26,0,0,Incomplete,,,,,11,20,44
+APP0031,A0031,Credit Card,Direct Sales,308000,2025-08-18,1,1,Approved,276000.0,,4.0,Axis,16,6,0
+APP0032,A0032,Business Loan,Facebook Ads,571000,2025-12-01,1,1,Rejected,,Low CIBIL,9.0,,21,17,47
+APP0033,A0033,Education Loan,Partner Referral,516000,2025-01-14,1,1,Approved,389000.0,,6.0,Axis,13,15,120
+APP0034,A0034,Personal Loan,Direct Sales,453000,2025-02-28,1,1,Rejected,,Insufficient Income,2.0,,16,27,34
+APP0035,A0035,Credit Card,Google Ads,134000,2025-08-11,1,1,Approved,108000.0,,5.0,ICICI,17,7,0
+APP0036,A0036,Personal Loan,Organic,102000,2025-07-18,0,0,Incomplete,,,,,22,32,24
+APP0037,A0037,Education Loan,Google Ads,81000,2025-05-15,0,0,Incomplete,,,,,13,27,71
+APP0038,A0038,Business Loan,Partner Referral,136000,2025-08-19,1,1,Approved,133000.0,,6.0,SBI,11,5,64
+APP0039,A0039,Home Loan,Partner Referral,492000,2025-02-18,1,1,Approved,421000.0,,13.0,Kotak,17,14,163
+APP0040,A0040,Personal Loan,Facebook Ads,560000,2025-06-26,0,0,Incomplete,,,,,19,36,57
+APP0041,A0041,Business Loan,Google Ads,252000,2025-11-01,0,0,Incomplete,,,,,19,39,58
+APP0042,A0042,Business Loan,Google Ads,321000,2025-10-02,1,1,Rejected,,Incomplete Documents,7.0,,16,23,24
+APP0043,A0043,Personal Loan,Organic,108000,2025-03-27,0,0,Incomplete,,,,,22,55,20
+APP0044,A0044,Business Loan,Facebook Ads,290000,2025-04-04,1,1,Rejected,,Insufficient Income,6.0,,9,24,80
+APP0045,A0045,Business Loan,Google Ads,151000,2025-09-07,1,1,Approved,126000.0,,9.0,ICICI,17,4,24
+APP0046,A0046,Credit Card,Google Ads,271000,2025-12-22,0,0,Incomplete,,,,,8,59,0
+APP0047,A0047,Personal Loan,Organic,388000,2025-09-03,1,1,Approved,292000.0,,4.0,ICICI,7,4,12
+APP0048,A0048,Personal Loan,Facebook Ads,110000,2025-06-28,1,1,Approved,96000.0,,6.0,SBI,21,8,12
+APP0049,A0049,Credit Card,Google Ads,283000,2025-01-11,1,1,Approved,263000.0,,1.0,SBI,20,3,0
+APP0050,A0050,Credit Card,Google Ads,564000,2025-12-04,1,1,Rejected,,High Obligations,3.0,,9,25,0
+APP0051,A0051,Personal Loan,Facebook Ads,219000,2025-07-22,1,1,Rejected,,Incomplete Documents,3.0,,21,31,12
+APP0052,A0052,Credit Card,Partner Referral,125000,2025-12-26,1,1,Approved,117000.0,,3.0,Kotak,10,9,0
+APP0053,A0053,Credit Card,Partner Referral,439000,2025-08-12,1,1,Approved,384000.0,,5.0,HDFC,12,8,0
+APP0054,A0054,Personal Loan,Facebook Ads,391000,2025-05-06,1,1,Rejected,,Low CIBIL,2.0,,19,44,12
+APP0055,A0055,Personal Loan,Organic,205000,2025-05-04,1,1,Rejected,,Policy Decline,6.0,,12,14,12
+APP0056,A0056,Business Loan,Partner Referral,158000,2025-03-20,1,1,Rejected,,Insufficient Income,7.0,,14,40,66
+APP0057,A0057,Credit Card,Partner Referral,281000,2025-07-27,1,1,Approved,218000.0,,3.0,Axis,11,13,0
+APP0058,A0058,Personal Loan,Google Ads,1073000,2025-05-24,0,0,Incomplete,,,,,19,36,47
+APP0059,A0059,Personal Loan,Facebook Ads,207000,2025-09-14,1,1,Approved,148000.0,,3.0,ICICI,19,10,28
+APP0060,A0060,Education Loan,Google Ads,188000,2025-10-04,1,1,Approved,170000.0,,6.0,SBI,11,11,88
+APP0061,A0061,Business Loan,Facebook Ads,300000,2025-03-06,0,0,Incomplete,,,,,20,59,51
+APP0062,A0062,Credit Card,Organic,220000,2025-10-25,1,1,Approved,212000.0,,3.0,ICICI,13,8,0
+APP0063,A0063,Business Loan,Organic,371000,2025-07-15,1,1,Rejected,,Insufficient Income,10.0,,19,25,44
+APP0064,A0064,Personal Loan,Facebook Ads,101000,2025-03-16,0,0,Incomplete,,,,,20,42,36
+APP0065,A0065,Home Loan,Organic,554000,2025-12-19,1,1,Rejected,,Incomplete Documents,12.0,,18,20,253
+APP0066,A0066,Business Loan,Partner Referral,322000,2025-10-07,1,1,Rejected,,Insufficient Income,10.0,,17,14,34
+APP0067,A0067,Home Loan,Google Ads,715000,2025-03-27,1,1,Approved,634000.0,,12.0,SBI,9,14,203
+APP0068,A0068,Credit Card,Google Ads,347000,2025-04-17,1,1,Approved,293000.0,,4.0,SBI,20,8,0
+APP0069,A0069,Personal Loan,Partner Referral,335000,2025-09-03,1,1,Rejected,,Low CIBIL,4.0,,14,26,53
+APP0070,A0070,Personal Loan,Google Ads,191000,2025-04-04,1,1,Rejected,,Incomplete Documents,3.0,,19,25,51
+APP0071,A0071,Credit Card,Organic,145000,2025-01-11,0,0,Incomplete,,,,,16,60,0
+APP0072,A0072,Personal Loan,Organic,326000,2025-05-22,1,1,Approved,288000.0,,3.0,HDFC,13,11,39
+APP0073,A0073,Personal Loan,Facebook Ads,261000,2025-12-12,1,1,Approved,206000.0,,4.0,IndusInd,19,12,46
+APP0074,A0074,Personal Loan,Google Ads,203000,2025-09-09,0,0,Incomplete,,,,,10,47,48
+APP0075,A0075,Personal Loan,Organic,394000,2025-04-05,1,1,Rejected,,Low CIBIL,2.0,,9,42,18
+APP0076,A0076,Credit Card,Partner Referral,124000,2025-06-11,1,1,Rejected,,Low CIBIL,3.0,,11,22,0
+APP0077,A0077,Home Loan,Google Ads,171000,2025-01-01,1,1,Rejected,,Low CIBIL,13.0,,10,34,259
+APP0078,A0078,Personal Loan,Google Ads,189000,2025-11-01,1,1,Rejected,,Incomplete Documents,3.0,,11,23,60
+APP0079,A0079,Business Loan,Facebook Ads,123000,2025-08-14,1,1,Approved,89000.0,,9.0,IndusInd,21,14,46
+APP0080,A0080,Business Loan,Google Ads,171000,2025-12-12,1,1,Approved,160000.0,,10.0,IndusInd,19,11,44
+APP0081,A0081,Credit Card,Google Ads,99000,2025-01-08,0,0,Incomplete,,,,,19,54,0
+APP0082,A0082,Personal Loan,Facebook Ads,269000,2025-10-20,1,1,Approved,198000.0,,2.0,Kotak,23,7,34
+APP0083,A0083,Personal Loan,Google Ads,832000,2025-01-20,1,1,Rejected,,Insufficient Income,3.0,,9,13,49
+APP0084,A0084,Credit Card,Organic,327000,2025-12-01,1,1,Rejected,,Incomplete Documents,1.0,,20,13,0
+APP0085,A0085,Personal Loan,Partner Referral,264000,2025-06-17,1,1,Approved,246000.0,,4.0,Kotak,11,12,16
+APP0086,A0086,Education Loan,Facebook Ads,217000,2025-07-25,1,1,Rejected,,Incomplete Documents,5.0,,19,34,60
+APP0087,A0087,Personal Loan,Facebook Ads,542000,2025-12-16,1,1,Approved,467000.0,,6.0,Kotak,20,5,33
+APP0088,A0088,Personal Loan,Facebook Ads,267000,2025-10-03,1,1,Approved,263000.0,,2.0,Kotak,21,5,53
+APP0089,A0089,Credit Card,Partner Referral,398000,2025-11-22,1,1,Approved,362000.0,,3.0,Kotak,10,9,0
+APP0090,A0090,Business Loan,Organic,178000,2025-04-07,1,1,Rejected,,Low CIBIL,8.0,,10,14,28
+APP0091,A0091,Credit Card,Walk-in,1013000,2025-05-06,1,1,Approved,964000.0,,5.0,HDFC,12,4,0
+APP0092,A0092,Credit Card,Partner Referral,273000,2025-12-14,0,0,Incomplete,,,,,16,54,0
+APP0093,A0093,Personal Loan,Partner Referral,144000,2025-11-04,1,1,Approved,130000.0,,2.0,SBI,12,8,30
+APP0094,A0094,Personal Loan,Direct Sales,494000,2025-12-06,1,1,Rejected,,High Obligations,5.0,,12,30,29
+APP0095,A0095,Credit Card,Partner Referral,549000,2025-05-16,0,0,Incomplete,,,,,12,43,0
+APP0096,A0096,Personal Loan,Partner Referral,438000,2025-09-10,1,1,Approved,323000.0,,5.0,IndusInd,10,5,45
+APP0097,A0097,Credit Card,Google Ads,174000,2025-08-10,0,0,Incomplete,,,,,21,55,0
+APP0098,A0098,Personal Loan,Google Ads,145000,2025-04-20,0,0,Incomplete,,,,,21,41,12
+APP0099,A0099,Personal Loan,Facebook Ads,286000,2025-03-19,1,1,Rejected,,Low CIBIL,6.0,,22,18,29
+APP0100,A0100,Personal Loan,Partner Referral,125000,2025-01-14,1,1,Rejected,,High Obligations,5.0,,12,30,34
+APP0101,A0101,Personal Loan,Facebook Ads,305000,2025-04-28,1,1,Approved,224000.0,,2.0,IndusInd,21,3,60
+APP0102,A0102,Home Loan,Partner Referral,193000,2025-02-05,1,1,Rejected,,Insufficient Income,13.0,,12,33,241
+APP0103,A0103,Credit Card,Partner Referral,473000,2025-02-20,1,1,Approved,369000.0,,1.0,Kotak,15,9,0
+APP0104,A0104,Personal Loan,Organic,185000,2025-07-11,1,1,Approved,160000.0,,2.0,Kotak,17,6,52
+APP0105,A0105,Business Loan,Google Ads,618000,2025-09-20,1,1,Approved,466000.0,,9.0,ICICI,12,13,59
+APP0106,A0106,Personal Loan,Google Ads,241000,2025-12-18,1,1,Rejected,,Insufficient Income,6.0,,21,22,60
+APP0107,A0107,Home Loan,Direct Sales,47000,2025-10-14,1,1,Rejected,,Insufficient Income,11.0,,14,14,188
+APP0108,A0108,Credit Card,Direct Sales,164000,2025-12-17,1,1,Approved,137000.0,,5.0,IndusInd,10,5,0
+APP0109,A0109,Credit Card,Facebook Ads,158000,2025-10-19,1,1,Approved,138000.0,,4.0,HDFC,23,13,0
+APP0110,A0110,Personal Loan,Organic,286000,2025-09-11,1,1,Rejected,,Incomplete Documents,4.0,,17,17,32
+APP0111,A0111,Education Loan,Facebook Ads,182000,2025-09-11,1,1,Approved,157000.0,,4.0,ICICI,20,10,107
+APP0112,A0112,Credit Card,Partner Referral,814000,2025-01-22,1,1,Approved,665000.0,,4.0,ICICI,11,9,0
+APP0113,A0113,Home Loan,Google Ads,565000,2025-03-21,1,1,Rejected,,Policy Decline,14.0,,19,39,243
+APP0114,A0114,Personal Loan,Google Ads,129000,2025-10-21,1,1,Rejected,,Incomplete Documents,3.0,,9,36,46
+APP0115,A0115,Credit Card,Google Ads,163000,2025-06-05,1,1,Approved,150000.0,,2.0,Kotak,14,8,0
+APP0116,A0116,Personal Loan,Facebook Ads,425000,2025-07-11,1,0,Pending,,,,,10,23,54
+APP0117,A0117,Business Loan,Facebook Ads,63000,2025-07-05,1,1,Approved,53000.0,,10.0,ICICI,20,13,43
+APP0118,A0118,Personal Loan,Partner Referral,644000,2025-12-22,1,0,Pending,,,,,14,17,41
+APP0119,A0119,Credit Card,Partner Referral,250000,2025-09-09,0,0,Incomplete,,,,,17,36,0
+APP0120,A0120,Personal Loan,Google Ads,437000,2025-05-14,1,1,Approved,362000.0,,3.0,SBI,21,4,12
+APP0121,A0121,Credit Card,Organic,437000,2025-08-08,1,1,Rejected,,Insufficient Income,4.0,,19,25,0
+APP0122,A0122,Business Loan,Organic,508000,2025-09-02,0,0,Incomplete,,,,,15,42,84
+APP0123,A0123,Personal Loan,Partner Referral,191000,2025-09-05,1,1,Approved,141000.0,,5.0,SBI,17,5,12
+APP0124,A0124,Education Loan,Direct Sales,418000,2025-02-01,0,0,Incomplete,,,,,11,24,93
+APP0125,A0125,Credit Card,Partner Referral,366000,2025-04-21,1,1,Approved,265000.0,,3.0,HDFC,16,7,0
+APP0126,A0126,Business Loan,Facebook Ads,149000,2025-12-02,0,0,Incomplete,,,,,21,26,84
+APP0127,A0127,Credit Card,Google Ads,389000,2025-03-28,1,0,Pending,,,,,17,5,0
+APP0128,A0128,Home Loan,Facebook Ads,59000,2025-12-27,1,1,Rejected,,Low CIBIL,12.0,,22,35,156
+APP0129,A0129,Personal Loan,Organic,1029000,2025-10-13,1,0,Pending,,,,,11,17,50
+APP0130,A0130,Credit Card,Direct Sales,324000,2025-05-19,0,0,Incomplete,,,,,14,40,0
+APP0131,A0131,Personal Loan,Partner Referral,343000,2025-10-27,0,0,Incomplete,,,,,14,57,60
+APP0132,A0132,Personal Loan,Partner Referral,304000,2025-03-17,1,1,Approved,245000.0,,2.0,IndusInd,17,6,18
+APP0133,A0133,Personal Loan,Partner Referral,426000,2025-12-09,1,1,Approved,397000.0,,4.0,HDFC,15,12,30
+APP0134,A0134,Education Loan,Google Ads,807000,2025-01-23,0,0,Incomplete,,,,,14,27,80
+APP0135,A0135,Personal Loan,Google Ads,493000,2025-09-28,0,0,Incomplete,,,,,13,58,42
+APP0136,A0136,Personal Loan,Google Ads,546000,2025-07-06,1,0,Pending,,,,,21,26,12
+APP0137,A0137,Home Loan,Google Ads,223000,2025-03-18,1,1,Approved,200000.0,,14.0,HDFC,13,7,267
+APP0138,A0138,Business Loan,Google Ads,970000,2025-12-21,1,1,Rejected,,Incomplete Documents,8.0,,18,29,76
+APP0139,A0139,Personal Loan,Facebook Ads,344000,2025-07-18,1,1,Approved,334000.0,,2.0,Kotak,22,9,55
+APP0140,A0140,Credit Card,Google Ads,189000,2025-09-04,1,1,Approved,151000.0,,3.0,Kotak,22,5,0
+APP0141,A0141,Credit Card,Google Ads,237000,2025-09-11,1,1,Approved,175000.0,,2.0,IndusInd,10,5,0
+APP0142,A0142,Personal Loan,Google Ads,66000,2025-04-21,1,1,Rejected,,Insufficient Income,5.0,,17,20,27
+APP0143,A0143,Credit Card,Partner Referral,465000,2025-04-23,1,0,Pending,,,,,11,14,0
+APP0144,A0144,Business Loan,Walk-in,520000,2025-03-02,1,1,Approved,422000.0,,6.0,HDFC,14,14,76
+APP0145,A0145,Credit Card,Organic,88000,2025-04-24,1,1,Approved,82000.0,,5.0,Kotak,17,13,0
+APP0146,A0146,Education Loan,Google Ads,685000,2025-11-18,1,1,Approved,526000.0,,4.0,ICICI,19,15,112
+APP0147,A0147,Education Loan,Google Ads,289000,2025-05-24,1,1,Rejected,,High Obligations,6.0,,20,13,89
+APP0148,A0148,Education Loan,Facebook Ads,430000,2025-10-12,1,1,Rejected,,Insufficient Income,4.0,,20,44,98
+APP0149,A0149,Credit Card,Organic,388000,2025-08-06,1,1,Approved,301000.0,,3.0,ICICI,20,11,0
+APP0150,A0150,Business Loan,Facebook Ads,341000,2025-10-15,1,0,Pending,,,,,20,13,32
+APP0151,A0151,Credit Card,Facebook Ads,290000,2025-02-12,1,1,Approved,261000.0,,2.0,Kotak,20,5,0
+APP0152,A0152,Business Loan,Google Ads,106000,2025-12-07,0,0,Incomplete,,,,,9,35,56
+APP0153,A0153,Personal Loan,Partner Referral,199000,2025-02-05,1,1,Rejected,,High Obligations,3.0,,14,38,21
+APP0154,A0154,Business Loan,Google Ads,627000,2025-01-12,1,1,Approved,536000.0,,8.0,ICICI,8,11,62
+APP0155,A0155,Credit Card,Organic,90000,2025-01-07,1,1,Rejected,,Low CIBIL,2.0,,11,20,0
+APP0156,A0156,Personal Loan,Facebook Ads,400000,2025-09-25,1,0,Pending,,,,,22,13,24
+APP0157,A0157,Personal Loan,Facebook Ads,478000,2025-06-12,1,1,Approved,410000.0,,6.0,IndusInd,22,7,55
+APP0158,A0158,Home Loan,Google Ads,121000,2025-11-15,1,0,Pending,,,,,10,18,262
+APP0159,A0159,Personal Loan,Facebook Ads,657000,2025-07-26,1,1,Rejected,,Incomplete Documents,2.0,,23,36,60
+APP0160,A0160,Personal Loan,Partner Referral,491000,2025-03-23,1,1,Approved,373000.0,,2.0,ICICI,13,4,60
+APP0161,A0161,Credit Card,Google Ads,648000,2025-11-16,1,1,Rejected,,Low CIBIL,5.0,,11,34,0
+APP0162,A0162,Personal Loan,Organic,423000,2025-02-01,1,1,Rejected,,Insufficient Income,6.0,,18,13,23
+APP0163,A0163,Education Loan,Partner Referral,311000,2025-03-12,1,1,Rejected,,Low CIBIL,5.0,,15,43,85
+APP0164,A0164,Personal Loan,Facebook Ads,210000,2025-12-09,1,1,Approved,171000.0,,4.0,HDFC,21,6,30
+APP0165,A0165,Personal Loan,Facebook Ads,943000,2025-09-03,0,0,Incomplete,,,,,21,50,17
+APP0166,A0166,Personal Loan,Facebook Ads,463000,2025-02-12,1,1,Rejected,,Incomplete Documents,4.0,,22,16,48
+APP0167,A0167,Personal Loan,Google Ads,438000,2025-01-27,1,1,Rejected,,Insufficient Income,2.0,,17,43,48
+APP0168,A0168,Personal Loan,Google Ads,342000,2025-11-01,1,1,Approved,338000.0,,3.0,Kotak,19,7,47
+APP0169,A0169,Home Loan,Google Ads,195000,2025-08-24,1,1,Rejected,,Policy Decline,12.0,,19,27,179
+APP0170,A0170,Credit Card,Google Ads,143000,2025-03-02,1,1,Approved,134000.0,,5.0,IndusInd,11,15,0
+APP0171,A0171,Personal Loan,Google Ads,94000,2025-03-10,1,1,Approved,71000.0,,6.0,HDFC,8,11,23
+APP0172,A0172,Credit Card,Facebook Ads,174000,2025-04-02,1,1,Rejected,,Incomplete Documents,5.0,,19,14,0
+APP0173,A0173,Personal Loan,Google Ads,281000,2025-09-06,1,1,Rejected,,Policy Decline,5.0,,12,20,48
+APP0174,A0174,Personal Loan,Facebook Ads,470000,2025-08-13,1,1,Approved,342000.0,,4.0,Kotak,21,10,27
+APP0175,A0175,Personal Loan,Direct Sales,224000,2025-07-27,0,0,Incomplete,,,,,16,24,42
+APP0176,A0176,Business Loan,Google Ads,217000,2025-04-25,1,1,Rejected,,Low CIBIL,9.0,,14,34,49
+APP0177,A0177,Personal Loan,Organic,138000,2025-08-26,1,0,Pending,,,,,12,22,20
+APP0178,A0178,Credit Card,Organic,407000,2025-01-07,1,1,Rejected,,Low CIBIL,2.0,,15,20,0
+APP0179,A0179,Personal Loan,Partner Referral,339000,2025-02-06,1,1,Approved,256000.0,,4.0,Axis,17,13,60
+APP0180,A0180,Personal Loan,Organic,134000,2025-02-01,1,1,Approved,94000.0,,4.0,ICICI,16,8,55
+APP0181,A0181,Credit Card,Direct Sales,288000,2025-03-15,1,1,Approved,233000.0,,3.0,HDFC,11,15,0
+APP0182,A0182,Personal Loan,Organic,362000,2025-04-17,1,1,Approved,270000.0,,2.0,ICICI,19,14,28
+APP0183,A0183,Business Loan,Direct Sales,274000,2025-12-10,0,0,Incomplete,,,,,16,54,41
+APP0184,A0184,Credit Card,Google Ads,238000,2025-11-07,1,1,Approved,201000.0,,2.0,Axis,19,3,0
+APP0185,A0185,Personal Loan,Facebook Ads,172000,2025-02-09,1,0,Pending,,,,,20,7,12
+APP0186,A0186,Home Loan,Google Ads,329000,2025-01-06,1,1,Rejected,,Incomplete Documents,12.0,,10,12,242
+APP0187,A0187,Business Loan,Organic,170000,2025-03-06,1,1,Rejected,,High Obligations,10.0,,14,25,45
+APP0188,A0188,Credit Card,Partner Referral,377000,2025-04-07,1,1,Approved,288000.0,,5.0,SBI,10,14,0
+APP0189,A0189,Credit Card,Partner Referral,271000,2025-11-20,1,1,Approved,257000.0,,3.0,Kotak,10,14,0
+APP0190,A0190,Business Loan,Google Ads,192000,2025-08-05,0,0,Incomplete,,,,,14,20,63
+APP0191,A0191,Business Loan,Partner Referral,41000,2025-08-25,1,1,Approved,39000.0,,9.0,SBI,16,10,52
+APP0192,A0192,Personal Loan,Facebook Ads,1346000,2025-02-28,1,1,Approved,1233000.0,,5.0,Axis,22,6,44
+APP0193,A0193,Home Loan,Organic,225000,2025-03-17,1,1,Approved,187000.0,,13.0,Axis,13,13,273
+APP0194,A0194,Business Loan,Partner Referral,133000,2025-05-13,1,1,Rejected,,Insufficient Income,10.0,,17,45,74
+APP0195,A0195,Personal Loan,Google Ads,153000,2025-10-07,1,1,Approved,138000.0,,3.0,SBI,10,15,19
+APP0196,A0196,Credit Card,Partner Referral,180000,2025-03-21,1,1,Rejected,,High Obligations,4.0,,11,41,0
+APP0197,A0197,Credit Card,Google Ads,354000,2025-06-12,1,0,Pending,,,,,12,20,0
+APP0198,A0198,Credit Card,Google Ads,474000,2025-04-20,1,1,Approved,448000.0,,5.0,ICICI,16,13,0
+APP0199,A0199,Business Loan,Organic,270000,2025-08-09,1,1,Rejected,,High Obligations,10.0,,21,12,31
+APP0200,A0200,Credit Card,Facebook Ads,464000,2025-10-10,1,1,Rejected,,Low CIBIL,3.0,,20,25,0
+APP0201,A0201,Credit Card,Facebook Ads,477000,2025-06-01,1,1,Approved,446000.0,,5.0,IndusInd,23,14,0
+APP0202,A0202,Credit Card,Google Ads,297000,2025-09-03,0,0,Incomplete,,,,,22,22,0
+APP0203,A0203,Personal Loan,Partner Referral,215000,2025-04-05,1,0,Pending,,,,,13,24,55
+APP0204,A0204,Credit Card,Partner Referral,184000,2025-02-20,1,0,Pending,,,,,16,12,0
+APP0205,A0205,Home Loan,Google Ads,213000,2025-12-16,0,0,Incomplete,,,,,21,29,271
+APP0206,A0206,Education Loan,Facebook Ads,325000,2025-04-12,1,1,Approved,265000.0,,4.0,Axis,21,13,74
+APP0207,A0207,Personal Loan,Facebook Ads,503000,2025-03-24,1,1,Rejected,,Policy Decline,3.0,,19,39,23
+APP0208,A0208,Personal Loan,Google Ads,694000,2025-10-16,1,1,Rejected,,Low CIBIL,2.0,,9,23,60
+APP0209,A0209,Credit Card,Google Ads,96000,2025-05-28,1,1,Approved,81000.0,,1.0,Kotak,11,5,0
+APP0210,A0210,Credit Card,Google Ads,300000,2025-07-06,1,1,Approved,241000.0,,4.0,ICICI,14,15,0
+APP0211,A0211,Business Loan,Facebook Ads,172000,2025-10-14,1,1,Rejected,,Policy Decline,7.0,,19,41,33
+APP0212,A0212,Home Loan,Partner Referral,443000,2025-06-26,1,1,Rejected,,Low CIBIL,14.0,,12,30,143
+APP0213,A0213,Business Loan,Google Ads,146000,2025-07-08,1,1,Rejected,,High Obligations,6.0,,15,13,66
+APP0214,A0214,Business Loan,Facebook Ads,490000,2025-10-20,1,1,Rejected,,Insufficient Income,8.0,,20,14,66
+APP0215,A0215,Personal Loan,Google Ads,623000,2025-03-14,1,1,Approved,512000.0,,4.0,HDFC,19,7,42
+APP0216,A0216,Business Loan,Google Ads,58000,2025-06-03,1,1,Rejected,,Incomplete Documents,8.0,,16,15,70
+APP0217,A0217,Credit Card,Organic,670000,2025-11-18,0,0,Incomplete,,,,,15,60,0
+APP0218,A0218,Personal Loan,Facebook Ads,250000,2025-11-07,1,0,Pending,,,,,22,6,51
+APP0219,A0219,Home Loan,Google Ads,185000,2025-01-07,1,1,Rejected,,Incomplete Documents,13.0,,16,27,128
+APP0220,A0220,Personal Loan,Google Ads,231000,2025-03-21,1,1,Approved,198000.0,,4.0,Kotak,14,12,25
+APP0221,A0221,Personal Loan,Google Ads,257000,2025-10-25,1,1,Approved,237000.0,,4.0,HDFC,10,9,56
+APP0222,A0222,Business Loan,Facebook Ads,324000,2025-09-13,1,1,Approved,254000.0,,7.0,ICICI,21,8,73
+APP0223,A0223,Home Loan,Partner Referral,430000,2025-06-18,1,0,Pending,,,,,10,29,127
+APP0224,A0224,Personal Loan,Google Ads,287000,2025-08-10,0,0,Incomplete,,,,,8,51,31
+APP0225,A0225,Business Loan,Facebook Ads,240000,2025-01-03,1,1,Rejected,,Insufficient Income,10.0,,20,20,24
+APP0226,A0226,Credit Card,Direct Sales,181000,2025-12-11,1,1,Approved,156000.0,,3.0,SBI,10,7,0
+APP0227,A0227,Business Loan,Google Ads,459000,2025-08-06,1,1,Approved,371000.0,,9.0,ICICI,19,12,41
+APP0228,A0228,Personal Loan,Google Ads,204000,2025-01-07,1,1,Rejected,,Low CIBIL,4.0,,10,34,47
+APP0229,A0229,Credit Card,Facebook Ads,208000,2025-04-20,1,1,Approved,203000.0,,5.0,Kotak,21,14,0
+APP0230,A0230,Home Loan,Facebook Ads,237000,2025-03-23,1,0,Pending,,,,,22,9,300
+APP0231,A0231,Credit Card,Google Ads,88000,2025-02-15,1,1,Rejected,,Low CIBIL,4.0,,14,14,0
+APP0232,A0232,Education Loan,Facebook Ads,929000,2025-09-05,1,1,Approved,683000.0,,5.0,HDFC,23,15,63
+APP0233,A0233,Personal Loan,Partner Referral,229000,2025-11-05,1,1,Rejected,,Insufficient Income,6.0,,10,33,49
+APP0234,A0234,Personal Loan,Google Ads,251000,2025-07-15,1,1,Approved,196000.0,,5.0,Kotak,10,12,22
+APP0235,A0235,Business Loan,Partner Referral,168000,2025-08-21,1,1,Approved,153000.0,,10.0,SBI,11,8,24
+APP0236,A0236,Home Loan,Partner Referral,212000,2025-11-26,1,1,Rejected,,Policy Decline,15.0,,12,24,207
+APP0237,A0237,Personal Loan,Organic,307000,2025-09-01,1,1,Approved,267000.0,,4.0,ICICI,15,13,16
+APP0238,A0238,Personal Loan,Google Ads,113000,2025-04-25,1,1,Rejected,,Insufficient Income,5.0,,10,38,34
+APP0239,A0239,Credit Card,Google Ads,206000,2025-02-26,1,0,Pending,,,,,16,26,0
+APP0240,A0240,Personal Loan,Google Ads,155000,2025-12-10,1,1,Rejected,,High Obligations,4.0,,18,28,16
+APP0241,A0241,Home Loan,Organic,486000,2025-11-02,1,1,Approved,353000.0,,15.0,Axis,17,5,187
+APP0242,A0242,Personal Loan,Facebook Ads,600000,2025-02-10,1,1,Approved,457000.0,,4.0,ICICI,23,11,33
+APP0243,A0243,Business Loan,Direct Sales,326000,2025-03-24,1,1,Rejected,,Low CIBIL,6.0,,9,28,41
+APP0244,A0244,Personal Loan,Direct Sales,225000,2025-09-09,1,1,Rejected,,Insufficient Income,5.0,,14,42,56
+APP0245,A0245,Home Loan,Google Ads,223000,2025-12-06,1,1,Approved,163000.0,,12.0,Axis,18,4,271
+APP0246,A0246,Personal Loan,Partner Referral,1108000,2025-11-04,1,1,Approved,868000.0,,3.0,ICICI,16,9,56
+APP0247,A0247,Credit Card,Google Ads,549000,2025-04-12,1,1,Rejected,,Incomplete Documents,1.0,,10,38,0
+APP0248,A0248,Business Loan,Facebook Ads,564000,2025-03-07,1,0,Pending,,,,,19,28,55
+APP0249,A0249,Business Loan,Google Ads,178000,2025-01-19,1,1,Approved,147000.0,,7.0,IndusInd,19,7,36
+APP0250,A0250,Personal Loan,Google Ads,268000,2025-05-24,0,0,Incomplete,,,,,17,58,31
+APP0251,A0251,Personal Loan,Organic,262000,2025-06-26,0,0,Incomplete,,,,,9,39,18
+APP0252,A0252,Home Loan,Google Ads,110000,2025-04-23,1,1,Approved,84000.0,,15.0,IndusInd,21,10,226
+APP0253,A0253,Business Loan,Google Ads,306000,2025-12-26,1,1,Approved,284000.0,,7.0,Kotak,18,3,50
+APP0254,A0254,Personal Loan,Organic,777000,2025-05-23,1,1,Rejected,,Low CIBIL,6.0,,16,23,45
+APP0255,A0255,Personal Loan,Facebook Ads,406000,2025-12-27,1,1,Rejected,,Insufficient Income,2.0,,23,13,35
+APP0256,A0256,Business Loan,Partner Referral,241000,2025-06-02,1,1,Approved,218000.0,,10.0,SBI,14,14,35
+APP0257,A0257,Personal Loan,Organic,454000,2025-03-08,1,0,Pending,,,,,12,13,33
+APP0258,A0258,Business Loan,Walk-in,812000,2025-08-19,1,1,Approved,731000.0,,7.0,Kotak,10,6,40
+APP0259,A0259,Business Loan,Google Ads,169000,2025-05-13,1,1,Approved,149000.0,,10.0,Axis,13,5,66
+APP0260,A0260,Business Loan,Partner Referral,266000,2025-10-20,1,1,Rejected,,Incomplete Documents,8.0,,14,13,46
+APP0261,A0261,Business Loan,Partner Referral,83000,2025-04-19,1,1,Rejected,,Incomplete Documents,6.0,,11,22,61
+APP0262,A0262,Credit Card,Facebook Ads,181000,2025-09-10,0,0,Incomplete,,,,,19,53,0
+APP0263,A0263,Personal Loan,Google Ads,566000,2025-03-10,1,1,Rejected,,Incomplete Documents,4.0,,9,26,44
+APP0264,A0264,Personal Loan,Organic,528000,2025-08-28,1,1,Rejected,,Incomplete Documents,2.0,,14,31,24
+APP0265,A0265,Credit Card,Organic,659000,2025-02-15,1,1,Rejected,,High Obligations,1.0,,22,28,0
+APP0266,A0266,Business Loan,Google Ads,593000,2025-10-18,0,0,Incomplete,,,,,18,40,27
+APP0267,A0267,Credit Card,Facebook Ads,505000,2025-01-11,1,1,Approved,490000.0,,3.0,ICICI,19,9,0
+APP0268,A0268,Business Loan,Google Ads,190000,2025-11-09,0,0,Incomplete,,,,,13,42,58
+APP0269,A0269,Credit Card,Google Ads,92000,2025-02-04,1,1,Approved,79000.0,,5.0,ICICI,18,9,0
+APP0270,A0270,Business Loan,Partner Referral,339000,2025-11-21,1,1,Approved,290000.0,,10.0,Axis,10,5,84
+APP0271,A0271,Personal Loan,Facebook Ads,240000,2025-03-10,1,1,Rejected,,Insufficient Income,3.0,,23,28,41
+APP0272,A0272,Personal Loan,Partner Referral,753000,2025-06-09,1,1,Rejected,,Insufficient Income,5.0,,11,35,12
+APP0273,A0273,Personal Loan,Google Ads,79000,2025-07-21,1,1,Rejected,,Insufficient Income,3.0,,14,22,16
+APP0274,A0274,Personal Loan,Google Ads,315000,2025-10-13,1,1,Approved,257000.0,,4.0,ICICI,19,3,32
+APP0275,A0275,Credit Card,Google Ads,243000,2025-09-04,1,1,Approved,175000.0,,3.0,Axis,21,5,0
+APP0276,A0276,Credit Card,Organic,194000,2025-06-03,1,1,Approved,165000.0,,3.0,SBI,8,11,0
+APP0277,A0277,Personal Loan,Facebook Ads,118000,2025-08-20,1,1,Approved,86000.0,,4.0,SBI,23,10,53
+APP0278,A0278,Credit Card,Partner Referral,480000,2025-05-04,1,0,Pending,,,,,16,19,0
+APP0279,A0279,Home Loan,Facebook Ads,199000,2025-05-06,1,1,Rejected,,Insufficient Income,14.0,,23,29,155
+APP0280,A0280,Credit Card,Google Ads,251000,2025-01-20,1,1,Rejected,,Low CIBIL,4.0,,19,42,0
+APP0281,A0281,Home Loan,Organic,67000,2025-01-14,0,0,Incomplete,,,,,12,60,281
+APP0282,A0282,Personal Loan,Google Ads,543000,2025-02-18,1,1,Approved,526000.0,,3.0,Axis,12,8,32
+APP0283,A0283,Credit Card,Google Ads,304000,2025-08-07,1,1,Approved,262000.0,,1.0,Axis,8,14,0
+APP0284,A0284,Credit Card,Facebook Ads,347000,2025-05-02,0,0,Incomplete,,,,,20,60,0
+APP0285,A0285,Education Loan,Organic,183000,2025-07-19,1,0,Pending,,,,,11,10,112
+APP0286,A0286,Personal Loan,Google Ads,281000,2025-11-17,1,1,Approved,262000.0,,5.0,Axis,10,8,53
+APP0287,A0287,Credit Card,Partner Referral,241000,2025-05-23,1,1,Approved,239000.0,,2.0,IndusInd,17,12,0
+APP0288,A0288,Personal Loan,Google Ads,975000,2025-11-20,0,0,Incomplete,,,,,21,29,46
+APP0289,A0289,Credit Card,Organic,737000,2025-08-04,0,0,Incomplete,,,,,19,59,0
+APP0290,A0290,Personal Loan,Google Ads,641000,2025-08-13,1,0,Pending,,,,,12,6,60
+APP0291,A0291,Personal Loan,Partner Referral,253000,2025-03-10,1,1,Approved,252000.0,,4.0,HDFC,10,11,56
+APP0292,A0292,Personal Loan,Facebook Ads,266000,2025-10-27,1,1,Rejected,,Insufficient Income,4.0,,21,37,31
+APP0293,A0293,Business Loan,Organic,202000,2025-01-05,1,1,Rejected,,Low CIBIL,7.0,,8,21,66
+APP0294,A0294,Personal Loan,Google Ads,241000,2025-02-05,1,0,Pending,,,,,13,30,43
+APP0295,A0295,Credit Card,Google Ads,374000,2025-11-18,1,1,Rejected,,Policy Decline,5.0,,17,41,0
+APP0296,A0296,Personal Loan,Google Ads,220000,2025-09-05,1,1,Rejected,,Insufficient Income,2.0,,12,25,48
+APP0297,A0297,Business Loan,Partner Referral,264000,2025-09-22,1,1,Rejected,,Low CIBIL,8.0,,12,44,24
+APP0298,A0298,Home Loan,Facebook Ads,683000,2025-04-04,1,1,Rejected,,Low CIBIL,15.0,,20,19,205
+APP0299,A0299,Personal Loan,Google Ads,187000,2025-10-22,1,1,Approved,150000.0,,3.0,Axis,20,15,26
+APP0300,A0300,Personal Loan,Google Ads,165000,2025-05-08,0,0,Incomplete,,,,,8,45,28
+APP0301,A0301,Credit Card,Facebook Ads,77000,2025-09-14,0,0,Incomplete,,,,,23,41,0
+APP0302,A0302,Personal Loan,Partner Referral,450000,2025-12-27,1,1,Rejected,,High Obligations,5.0,,14,39,14
+APP0303,A0303,Personal Loan,Facebook Ads,698000,2025-06-01,1,1,Approved,538000.0,,5.0,Axis,21,11,39
+APP0304,A0304,Personal Loan,Partner Referral,684000,2025-07-07,0,0,Incomplete,,,,,15,40,40
+APP0305,A0305,Business Loan,Organic,311000,2025-02-23,0,0,Incomplete,,,,,7,41,63
+APP0306,A0306,Home Loan,Facebook Ads,190000,2025-06-17,1,1,Approved,180000.0,,13.0,Axis,8,6,300
+APP0307,A0307,Business Loan,Partner Referral,860000,2025-01-23,1,1,Rejected,,Insufficient Income,6.0,,11,16,24
+APP0308,A0308,Personal Loan,Facebook Ads,244000,2025-10-08,1,1,Approved,217000.0,,4.0,IndusInd,20,4,22
+APP0309,A0309,Credit Card,Direct Sales,300000,2025-07-08,1,1,Approved,284000.0,,3.0,ICICI,13,6,0
+APP0310,A0310,Credit Card,Organic,130000,2025-08-05,1,1,Rejected,,Low CIBIL,4.0,,21,27,0
+APP0311,A0311,Personal Loan,Partner Referral,178000,2025-07-07,1,0,Pending,,,,,11,30,33
+APP0312,A0312,Business Loan,Google Ads,286000,2025-03-11,1,1,Rejected,,Incomplete Documents,10.0,,15,36,68
+APP0313,A0313,Personal Loan,Partner Referral,169000,2025-04-24,0,0,Incomplete,,,,,17,30,36
+APP0314,A0314,Credit Card,Partner Referral,100000,2025-07-04,1,1,Approved,95000.0,,1.0,HDFC,11,6,0
+APP0315,A0315,Personal Loan,Facebook Ads,127000,2025-02-24,1,1,Rejected,,Insufficient Income,2.0,,22,38,32
+APP0316,A0316,Credit Card,Organic,152000,2025-01-11,0,0,Incomplete,,,,,9,34,0
+APP0317,A0317,Personal Loan,Facebook Ads,274000,2025-01-09,1,1,Rejected,,Incomplete Documents,3.0,,21,33,25
+APP0318,A0318,Business Loan,Partner Referral,428000,2025-07-21,1,1,Rejected,,High Obligations,8.0,,13,17,29
+APP0319,A0319,Credit Card,Partner Referral,302000,2025-12-21,1,1,Approved,269000.0,,4.0,Axis,14,5,0
+APP0320,A0320,Credit Card,Google Ads,378000,2025-02-07,1,1,Approved,294000.0,,2.0,Axis,8,3,0
+APP0321,A0321,Credit Card,Partner Referral,342000,2025-11-24,1,1,Approved,245000.0,,3.0,IndusInd,11,14,0
+APP0322,A0322,Personal Loan,Google Ads,230000,2025-12-02,0,0,Incomplete,,,,,21,23,16
+APP0323,A0323,Credit Card,Facebook Ads,203000,2025-06-01,1,1,Rejected,,High Obligations,3.0,,19,17,0
+APP0324,A0324,Personal Loan,Google Ads,326000,2025-07-05,1,1,Approved,265000.0,,6.0,HDFC,12,13,38
+APP0325,A0325,Home Loan,Google Ads,265000,2025-06-14,1,0,Pending,,,,,22,20,214
+APP0326,A0326,Credit Card,Direct Sales,179000,2025-09-12,1,1,Rejected,,Insufficient Income,2.0,,11,36,0
+APP0327,A0327,Personal Loan,Google Ads,430000,2025-01-22,0,0,Incomplete,,,,,16,33,12
+APP0328,A0328,Credit Card,Google Ads,882000,2025-02-26,1,1,Approved,696000.0,,3.0,ICICI,14,14,0
+APP0329,A0329,Personal Loan,Google Ads,162000,2025-05-05,1,1,Approved,158000.0,,5.0,Axis,8,7,50
+APP0330,A0330,Education Loan,Google Ads,361000,2025-02-15,0,0,Incomplete,,,,,17,48,99
+APP0331,A0331,Business Loan,Partner Referral,261000,2025-07-18,1,1,Rejected,,Insufficient Income,6.0,,14,33,66
+APP0332,A0332,Personal Loan,Organic,173000,2025-08-06,1,1,Rejected,,Insufficient Income,2.0,,21,44,60
+APP0333,A0333,Personal Loan,Organic,127000,2025-03-19,1,1,Rejected,,Low CIBIL,6.0,,22,12,26
+APP0334,A0334,Credit Card,Google Ads,514000,2025-02-11,1,1,Approved,416000.0,,4.0,SBI,9,5,0
+APP0335,A0335,Personal Loan,Facebook Ads,282000,2025-05-23,1,0,Pending,,,,,21,25,31
+APP0336,A0336,Personal Loan,Partner Referral,96000,2025-08-27,1,1,Rejected,,Insufficient Income,6.0,,12,39,20
+APP0337,A0337,Business Loan,Partner Referral,1729000,2025-01-26,1,1,Approved,1431000.0,,7.0,ICICI,10,12,49
+APP0338,A0338,Home Loan,Direct Sales,131000,2025-12-02,1,1,Rejected,,Insufficient Income,13.0,,16,39,168
+APP0339,A0339,Credit Card,Organic,309000,2025-06-26,1,1,Approved,280000.0,,4.0,ICICI,8,8,0
+APP0340,A0340,Personal Loan,Facebook Ads,137000,2025-01-15,0,0,Incomplete,,,,,21,37,60
+APP0341,A0341,Personal Loan,Partner Referral,397000,2025-06-07,1,1,Approved,396000.0,,4.0,Kotak,11,14,40
+APP0342,A0342,Personal Loan,Partner Referral,319000,2025-04-06,1,1,Rejected,,High Obligations,3.0,,14,22,22
+APP0343,A0343,Education Loan,Partner Referral,242000,2025-09-22,1,1,Rejected,,Low CIBIL,4.0,,11,21,83
+APP0344,A0344,Home Loan,Facebook Ads,398000,2025-09-07,1,1,Rejected,,Low CIBIL,13.0,,8,42,245
+APP0345,A0345,Home Loan,Partner Referral,303000,2025-07-28,1,1,Rejected,,Insufficient Income,12.0,,13,35,284
+APP0346,A0346,Credit Card,Google Ads,290000,2025-06-03,1,1,Approved,254000.0,,1.0,ICICI,11,14,0
+APP0347,A0347,Personal Loan,Partner Referral,253000,2025-05-21,1,1,Rejected,,Incomplete Documents,5.0,,16,20,43
+APP0348,A0348,Business Loan,Facebook Ads,295000,2025-04-02,1,0,Pending,,,,,19,20,39
+APP0349,A0349,Credit Card,Facebook Ads,380000,2025-09-21,1,1,Approved,298000.0,,5.0,Axis,22,10,0
+APP0350,A0350,Credit Card,Organic,1440000,2025-08-10,1,1,Approved,1139000.0,,3.0,Axis,10,10,0
+APP0351,A0351,Business Loan,Google Ads,294000,2025-07-15,1,1,Approved,219000.0,,7.0,ICICI,20,5,49
+APP0352,A0352,Business Loan,Facebook Ads,247000,2025-04-09,1,1,Approved,198000.0,,10.0,Kotak,20,10,44
+APP0353,A0353,Credit Card,Partner Referral,592000,2025-05-13,1,1,Approved,461000.0,,1.0,Kotak,15,13,0
+APP0354,A0354,Credit Card,Google Ads,428000,2025-04-14,0,0,Incomplete,,,,,18,53,0
+APP0355,A0355,Business Loan,Facebook Ads,309000,2025-07-14,0,0,Incomplete,,,,,21,51,71
+APP0356,A0356,Education Loan,Direct Sales,276000,2025-04-05,1,1,Approved,256000.0,,6.0,Axis,15,12,87
+APP0357,A0357,Education Loan,Partner Referral,360000,2025-10-17,1,1,Approved,307000.0,,8.0,HDFC,14,12,76
+APP0358,A0358,Credit Card,Facebook Ads,214000,2025-09-15,1,1,Rejected,,Low CIBIL,2.0,,20,31,0
+APP0359,A0359,Personal Loan,Facebook Ads,168000,2025-11-26,1,1,Approved,158000.0,,6.0,SBI,21,11,12
+APP0360,A0360,Credit Card,Partner Referral,215000,2025-10-06,0,0,Incomplete,,,,,15,48,0
+APP0361,A0361,Personal Loan,Facebook Ads,183000,2025-05-12,1,1,Approved,148000.0,,6.0,SBI,21,12,24
+APP0362,A0362,Personal Loan,Direct Sales,146000,2025-07-08,1,1,Rejected,,Low CIBIL,5.0,,13,41,37
+APP0363,A0363,Education Loan,Partner Referral,346000,2025-08-19,1,0,Pending,,,,,10,29,105
+APP0364,A0364,Home Loan,Google Ads,143000,2025-07-26,1,1,Approved,103000.0,,11.0,Axis,11,4,219
+APP0365,A0365,Credit Card,Google Ads,152000,2025-01-14,1,1,Approved,138000.0,,4.0,ICICI,19,10,0
+APP0366,A0366,Personal Loan,Organic,182000,2025-01-10,1,1,Approved,181000.0,,5.0,IndusInd,12,3,45
+APP0367,A0367,Personal Loan,Facebook Ads,820000,2025-02-16,1,1,Approved,694000.0,,6.0,Kotak,19,13,22
+APP0368,A0368,Credit Card,Facebook Ads,286000,2025-07-27,1,1,Approved,278000.0,,2.0,Axis,23,10,0
+APP0369,A0369,Personal Loan,Facebook Ads,148000,2025-02-05,1,1,Rejected,,Insufficient Income,6.0,,19,24,51
+APP0370,A0370,Business Loan,Partner Referral,236000,2025-09-26,1,1,Rejected,,Low CIBIL,9.0,,10,19,84
+APP0371,A0371,Credit Card,Direct Sales,182000,2025-07-07,1,1,Rejected,,High Obligations,5.0,,9,34,0
+APP0372,A0372,Personal Loan,Facebook Ads,306000,2025-09-20,1,1,Approved,236000.0,,5.0,IndusInd,19,10,24
+APP0373,A0373,Personal Loan,Google Ads,177000,2025-05-08,1,1,Rejected,,Low CIBIL,4.0,,8,12,30
+APP0374,A0374,Home Loan,Partner Referral,275000,2025-06-02,1,1,Rejected,,Incomplete Documents,12.0,,11,36,277
+APP0375,A0375,Home Loan,Google Ads,496000,2025-11-22,1,1,Rejected,,Policy Decline,11.0,,12,39,189
+APP0376,A0376,Credit Card,Google Ads,822000,2025-08-14,1,1,Rejected,,High Obligations,5.0,,21,32,0
+APP0377,A0377,Credit Card,Facebook Ads,300000,2025-09-07,1,1,Approved,256000.0,,1.0,Axis,20,3,0
+APP0378,A0378,Business Loan,Partner Referral,694000,2025-09-20,1,1,Rejected,,Incomplete Documents,10.0,,14,24,34
+APP0379,A0379,Personal Loan,Google Ads,93000,2025-01-16,1,1,Approved,82000.0,,6.0,Kotak,12,5,21
+APP0380,A0380,Business Loan,Google Ads,476000,2025-11-05,1,1,Rejected,,Incomplete Documents,10.0,,18,19,44
+APP0381,A0381,Business Loan,Partner Referral,187000,2025-02-22,1,1,Approved,148000.0,,6.0,Axis,10,11,49
+APP0382,A0382,Business Loan,Facebook Ads,370000,2025-04-16,1,1,Rejected,,Low CIBIL,9.0,,20,39,63
+APP0383,A0383,Personal Loan,Facebook Ads,450000,2025-10-14,0,0,Incomplete,,,,,19,54,47
+APP0384,A0384,Personal Loan,Facebook Ads,166000,2025-01-27,1,1,Approved,152000.0,,6.0,SBI,20,15,30
+APP0385,A0385,Personal Loan,Organic,382000,2025-04-14,0,0,Incomplete,,,,,11,20,48
+APP0386,A0386,Home Loan,Google Ads,249000,2025-02-04,1,1,Rejected,,High Obligations,15.0,,14,19,214
+APP0387,A0387,Personal Loan,Facebook Ads,85000,2025-08-25,1,1,Rejected,,Low CIBIL,5.0,,9,20,50
+APP0388,A0388,Personal Loan,Direct Sales,205000,2025-11-20,1,1,Rejected,,Insufficient Income,3.0,,9,24,43
+APP0389,A0389,Business Loan,Google Ads,170000,2025-01-18,0,0,Incomplete,,,,,11,28,63
+APP0390,A0390,Personal Loan,Google Ads,93000,2025-11-19,1,1,Rejected,,Low CIBIL,4.0,,17,26,19
+APP0391,A0391,Credit Card,Facebook Ads,206000,2025-09-23,1,1,Rejected,,Incomplete Documents,5.0,,23,28,0
+APP0392,A0392,Credit Card,Organic,213000,2025-09-04,1,1,Rejected,,Insufficient Income,2.0,,13,13,0
+APP0393,A0393,Business Loan,Google Ads,204000,2025-08-04,1,1,Approved,199000.0,,7.0,SBI,13,8,46
+APP0394,A0394,Credit Card,Organic,465000,2025-02-27,1,1,Approved,444000.0,,2.0,Axis,12,14,0
+APP0395,A0395,Personal Loan,Partner Referral,532000,2025-12-23,1,1,Approved,379000.0,,4.0,Kotak,12,3,12
+APP0396,A0396,Credit Card,Partner Referral,240000,2025-11-20,1,1,Approved,224000.0,,1.0,Kotak,14,3,0
+APP0397,A0397,Personal Loan,Facebook Ads,350000,2025-05-06,1,1,Rejected,,Incomplete Documents,4.0,,23,24,53
+APP0398,A0398,Education Loan,Facebook Ads,304000,2025-01-14,1,1,Approved,302000.0,,6.0,ICICI,19,3,112
+APP0399,A0399,Personal Loan,Facebook Ads,685000,2025-08-23,1,1,Approved,491000.0,,3.0,HDFC,19,6,32
+APP0400,A0400,Credit Card,Facebook Ads,272000,2025-12-17,0,0,Incomplete,,,,,20,34,0
+APP0401,A0401,Personal Loan,Partner Referral,268000,2025-06-27,1,1,Approved,206000.0,,4.0,Kotak,14,12,12
+APP0402,A0402,Personal Loan,Facebook Ads,223000,2025-12-27,1,1,Rejected,,Insufficient Income,4.0,,23,25,43
+APP0403,A0403,Home Loan,Google Ads,551000,2025-03-19,0,0,Incomplete,,,,,9,33,184
+APP0404,A0404,Credit Card,Organic,139000,2025-12-23,1,1,Approved,103000.0,,3.0,ICICI,7,11,0
+APP0405,A0405,Credit Card,Facebook Ads,182000,2025-01-26,1,1,Approved,171000.0,,4.0,Kotak,19,15,0
+APP0406,A0406,Personal Loan,Google Ads,149000,2025-04-04,1,1,Rejected,,Incomplete Documents,4.0,,14,12,36
+APP0407,A0407,Credit Card,Google Ads,585000,2025-03-02,1,1,Approved,564000.0,,2.0,Kotak,18,5,0
+APP0408,A0408,Personal Loan,Google Ads,830000,2025-01-03,1,1,Approved,668000.0,,6.0,IndusInd,22,10,52
+APP0409,A0409,Personal Loan,Google Ads,375000,2025-11-02,0,0,Incomplete,,,,,13,36,36
+APP0410,A0410,Credit Card,Google Ads,199000,2025-01-04,1,1,Rejected,,Insufficient Income,5.0,,14,42,0
+APP0411,A0411,Credit Card,Walk-in,360000,2025-08-16,1,1,Approved,348000.0,,4.0,Axis,15,8,0
+APP0412,A0412,Home Loan,Google Ads,125000,2025-11-15,1,0,Pending,,,,,19,16,201
+APP0413,A0413,Personal Loan,Facebook Ads,426000,2025-05-27,1,1,Rejected,,Incomplete Documents,4.0,,9,34,20
+APP0414,A0414,Personal Loan,Direct Sales,1036000,2025-05-17,1,1,Rejected,,Incomplete Documents,5.0,,11,33,18
+APP0415,A0415,Personal Loan,Partner Referral,371000,2025-05-04,1,1,Approved,262000.0,,5.0,HDFC,15,6,51
+APP0416,A0416,Credit Card,Organic,328000,2025-11-01,1,1,Approved,299000.0,,5.0,ICICI,19,7,0
+APP0417,A0417,Home Loan,Organic,124000,2025-11-15,1,1,Rejected,,Incomplete Documents,13.0,,11,13,221
+APP0418,A0418,Credit Card,Facebook Ads,568000,2025-10-09,1,1,Approved,484000.0,,4.0,SBI,20,13,0
+APP0419,A0419,Personal Loan,Google Ads,376000,2025-08-07,1,1,Rejected,,Incomplete Documents,2.0,,21,40,16
+APP0420,A0420,Business Loan,Google Ads,307000,2025-11-02,0,0,Incomplete,,,,,11,26,52
+APP0421,A0421,Home Loan,Google Ads,163000,2025-06-23,0,0,Incomplete,,,,,12,30,220
+APP0422,A0422,Personal Loan,Google Ads,319000,2025-03-16,1,1,Approved,226000.0,,6.0,HDFC,9,12,31
+APP0423,A0423,Business Loan,Organic,106000,2025-07-16,1,1,Approved,79000.0,,9.0,ICICI,21,3,75
+APP0424,A0424,Personal Loan,Facebook Ads,559000,2025-04-08,1,1,Approved,406000.0,,2.0,Axis,22,6,49
+APP0425,A0425,Credit Card,Facebook Ads,299000,2025-07-16,1,1,Rejected,,Incomplete Documents,4.0,,20,37,0
+APP0426,A0426,Business Loan,Organic,237000,2025-05-26,1,1,Rejected,,Incomplete Documents,6.0,,14,30,54
+APP0427,A0427,Business Loan,Direct Sales,229000,2025-11-13,1,1,Rejected,,Low CIBIL,7.0,,12,35,74
+APP0428,A0428,Business Loan,Partner Referral,331000,2025-12-11,1,1,Rejected,,Insufficient Income,8.0,,10,33,57
+APP0429,A0429,Personal Loan,Organic,80000,2025-02-19,1,1,Rejected,,Low CIBIL,2.0,,18,23,51
+APP0430,A0430,Home Loan,Google Ads,348000,2025-11-25,1,1,Approved,301000.0,,12.0,ICICI,9,14,158
+APP0431,A0431,Education Loan,Facebook Ads,100000,2025-05-03,1,1,Approved,99000.0,,8.0,Kotak,20,13,60
+APP0432,A0432,Credit Card,Organic,289000,2025-12-26,0,0,Incomplete,,,,,18,50,0
+APP0433,A0433,Credit Card,Partner Referral,300000,2025-01-01,1,1,Approved,255000.0,,1.0,Kotak,11,8,0
+APP0434,A0434,Home Loan,Partner Referral,157000,2025-09-20,0,0,Incomplete,,,,,15,39,264
+APP0435,A0435,Education Loan,Google Ads,253000,2025-05-24,1,0,Pending,,,,,21,30,60
+APP0436,A0436,Education Loan,Facebook Ads,154000,2025-01-13,1,1,Rejected,,Low CIBIL,4.0,,22,42,86
+APP0437,A0437,Personal Loan,Google Ads,452000,2025-06-05,1,1,Approved,330000.0,,2.0,Axis,14,13,44
+APP0438,A0438,Personal Loan,Partner Referral,226000,2025-04-26,0,0,Incomplete,,,,,17,51,31
+APP0439,A0439,Personal Loan,Google Ads,123000,2025-03-07,0,0,Incomplete,,,,,12,20,60
+APP0440,A0440,Credit Card,Facebook Ads,165000,2025-08-26,1,1,Approved,138000.0,,2.0,ICICI,10,10,0
+APP0441,A0441,Personal Loan,Facebook Ads,234000,2025-08-13,1,1,Rejected,,Incomplete Documents,5.0,,22,13,46
+APP0442,A0442,Personal Loan,Direct Sales,276000,2025-12-16,1,1,Rejected,,Low CIBIL,4.0,,13,28,33
+APP0443,A0443,Credit Card,Google Ads,279000,2025-01-17,1,1,Approved,197000.0,,4.0,Axis,21,11,0
+APP0444,A0444,Business Loan,Organic,469000,2025-03-06,1,1,Approved,384000.0,,9.0,SBI,8,12,39
+APP0445,A0445,Personal Loan,Partner Referral,902000,2025-09-10,1,1,Rejected,,Insufficient Income,2.0,,11,17,48
+APP0446,A0446,Credit Card,Google Ads,275000,2025-09-11,0,0,Incomplete,,,,,19,41,0
+APP0447,A0447,Home Loan,Organic,176000,2025-07-13,1,1,Rejected,,Low CIBIL,12.0,,8,18,201
+APP0448,A0448,Credit Card,Facebook Ads,731000,2025-05-19,1,1,Rejected,,Policy Decline,5.0,,9,13,0
+APP0449,A0449,Personal Loan,Partner Referral,742000,2025-06-14,0,0,Incomplete,,,,,13,47,12
+APP0450,A0450,Home Loan,Partner Referral,164000,2025-04-22,1,1,Rejected,,Low CIBIL,14.0,,13,35,259
+APP0451,A0451,Personal Loan,Organic,1072000,2025-01-19,1,1,Approved,837000.0,,4.0,IndusInd,22,14,33
+APP0452,A0452,Personal Loan,Direct Sales,228000,2025-07-15,1,1,Approved,185000.0,,6.0,HDFC,9,14,23
+APP0453,A0453,Personal Loan,Organic,449000,2025-04-05,1,1,Approved,445000.0,,6.0,Kotak,7,3,28
+APP0454,A0454,Credit Card,Direct Sales,82000,2025-03-06,1,1,Approved,71000.0,,5.0,ICICI,13,5,0
+APP0455,A0455,Credit Card,Organic,223000,2025-11-10,1,1,Rejected,,High Obligations,5.0,,17,35,0
+APP0456,A0456,Education Loan,Facebook Ads,538000,2025-11-11,0,0,Incomplete,,,,,8,42,96
+APP0457,A0457,Business Loan,Direct Sales,112000,2025-07-07,1,1,Approved,97000.0,,8.0,Kotak,10,8,73
+APP0458,A0458,Business Loan,Google Ads,176000,2025-09-03,0,0,Incomplete,,,,,21,57,50
+APP0459,A0459,Credit Card,Organic,476000,2025-10-25,1,1,Approved,369000.0,,4.0,Axis,17,8,0
+APP0460,A0460,Personal Loan,Google Ads,298000,2025-12-04,1,1,Rejected,,Low CIBIL,4.0,,16,29,14
+APP0461,A0461,Personal Loan,Partner Referral,259000,2025-12-09,1,1,Rejected,,Insufficient Income,3.0,,10,32,46
+APP0462,A0462,Personal Loan,Direct Sales,209000,2025-10-05,1,1,Rejected,,Insufficient Income,2.0,,15,28,42
+APP0463,A0463,Business Loan,Facebook Ads,243000,2025-09-17,1,1,Rejected,,Low CIBIL,7.0,,20,36,30
+APP0464,A0464,Business Loan,Facebook Ads,741000,2025-10-22,1,1,Rejected,,Policy Decline,7.0,,22,22,70
+APP0465,A0465,Credit Card,Facebook Ads,246000,2025-04-12,1,1,Rejected,,Low CIBIL,2.0,,10,26,0
+APP0466,A0466,Credit Card,Organic,334000,2025-10-21,1,1,Rejected,,Incomplete Documents,1.0,,7,31,0
+APP0467,A0467,Personal Loan,Google Ads,418000,2025-05-07,1,1,Approved,354000.0,,2.0,HDFC,14,11,17
+APP0468,A0468,Personal Loan,Google Ads,547000,2025-01-11,1,1,Rejected,,High Obligations,3.0,,22,17,21
+APP0469,A0469,Credit Card,Facebook Ads,159000,2025-02-20,1,1,Approved,118000.0,,3.0,SBI,20,4,0
+APP0470,A0470,Business Loan,Facebook Ads,265000,2025-11-05,0,0,Incomplete,,,,,23,50,37
+APP0471,A0471,Personal Loan,Google Ads,109000,2025-02-13,0,0,Incomplete,,,,,20,24,12
+APP0472,A0472,Credit Card,Google Ads,430000,2025-12-27,0,0,Incomplete,,,,,18,25,0
+APP0473,A0473,Personal Loan,Google Ads,90000,2025-05-23,0,0,Incomplete,,,,,22,32,14
+APP0474,A0474,Home Loan,Organic,80000,2025-09-27,1,1,Rejected,,Incomplete Documents,15.0,,18,19,230
+APP0475,A0475,Personal Loan,Partner Referral,214000,2025-04-27,1,1,Approved,157000.0,,4.0,Axis,10,8,56
+APP0476,A0476,Credit Card,Partner Referral,289000,2025-05-28,0,0,Incomplete,,,,,16,44,0
+APP0477,A0477,Personal Loan,Google Ads,209000,2025-09-11,1,1,Approved,155000.0,,4.0,Kotak,19,8,29
+APP0478,A0478,Credit Card,Partner Referral,289000,2025-05-04,1,1,Approved,244000.0,,3.0,Axis,12,6,0
+APP0479,A0479,Business Loan,Google Ads,316000,2025-10-23,0,0,Incomplete,,,,,9,35,50
+APP0480,A0480,Personal Loan,Facebook Ads,98000,2025-09-27,1,1,Rejected,,Insufficient Income,3.0,,20,15,33
+APP0481,A0481,Credit Card,Google Ads,596000,2025-06-19,1,1,Approved,575000.0,,5.0,HDFC,15,5,0
+APP0482,A0482,Personal Loan,Organic,366000,2025-06-06,1,1,Approved,272000.0,,2.0,SBI,11,11,60
+APP0483,A0483,Personal Loan,Organic,372000,2025-08-01,1,1,Approved,318000.0,,4.0,SBI,22,7,38
+APP0484,A0484,Personal Loan,Partner Referral,485000,2025-09-12,1,0,Pending,,,,,11,30,17
+APP0485,A0485,Personal Loan,Partner Referral,651000,2025-02-20,1,1,Approved,560000.0,,5.0,ICICI,11,11,22
+APP0486,A0486,Personal Loan,Partner Referral,115000,2025-03-10,1,0,Pending,,,,,10,17,23
+APP0487,A0487,Credit Card,Facebook Ads,246000,2025-04-23,1,1,Approved,217000.0,,4.0,Axis,22,5,0
+APP0488,A0488,Personal Loan,Organic,223000,2025-06-15,1,1,Rejected,,Insufficient Income,6.0,,20,12,12
+APP0489,A0489,Credit Card,Google Ads,155000,2025-06-16,0,0,Incomplete,,,,,11,41,0
+APP0490,A0490,Credit Card,Walk-in,633000,2025-09-16,1,1,Approved,500000.0,,2.0,IndusInd,12,8,0
+APP0491,A0491,Credit Card,Organic,1311000,2025-06-02,1,1,Approved,1073000.0,,5.0,Kotak,21,6,0
+APP0492,A0492,Personal Loan,Google Ads,393000,2025-04-28,1,1,Approved,288000.0,,2.0,SBI,16,9,59
+APP0493,A0493,Credit Card,Google Ads,227000,2025-07-02,1,1,Rejected,,High Obligations,5.0,,11,29,0
+APP0494,A0494,Personal Loan,Google Ads,290000,2025-07-17,0,0,Incomplete,,,,,22,51,39
+APP0495,A0495,Credit Card,Google Ads,454000,2025-08-01,1,1,Rejected,,Incomplete Documents,3.0,,19,23,0
+APP0496,A0496,Personal Loan,Partner Referral,295000,2025-12-28,1,1,Rejected,,Insufficient Income,5.0,,12,22,54
+APP0497,A0497,Business Loan,Facebook Ads,75000,2025-06-19,1,1,Approved,57000.0,,9.0,HDFC,21,14,30
+APP0498,A0498,Home Loan,Organic,379000,2025-04-07,1,1,Rejected,,Insufficient Income,13.0,,15,13,264
+APP0499,A0499,Home Loan,Facebook Ads,250000,2025-05-24,0,0,Incomplete,,,,,22,23,149
+APP0500,A0500,Personal Loan,Organic,529000,2025-06-24,0,0,Incomplete,,,,,14,29,52

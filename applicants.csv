@@ -1,0 +1,501 @@
+applicant_id,name,age,city,product,source,application_date,cibil_score,monthly_income,profile_completeness_score,employer_category,state
+A0001,Applicant_1,36,Delhi,Business Loan,Google Ads,2025-04-05,668,224782,82,Private,Delhi
+A0002,Applicant_2,55,Ahmedabad,Credit Card,Google Ads,2025-11-23,702,168034,97,Student/Unemployed,Gujarat
+A0003,Applicant_3,34,Kolkata,Business Loan,Direct Sales,2025-07-24,667,96027,76,Government,West Bengal
+A0004,Applicant_4,46,Pune,Credit Card,Google Ads,2025-11-07,740,137346,88,Self-employed,Maharashtra
+A0005,Applicant_5,27,Pune,Personal Loan,Facebook Ads,2025-12-17,670,38286,89,Self-employed,Maharashtra
+A0006,Applicant_6,47,Pune,Credit Card,Organic,2025-01-09,666,129853,76,Private,Maharashtra
+A0007,Applicant_7,27,Pune,Business Loan,Google Ads,2025-08-17,681,118477,98,Private,Maharashtra
+A0008,Applicant_8,44,Bengaluru,Home Loan,Facebook Ads,2025-03-07,701,55603,74,Student/Unemployed,Karnataka
+A0009,Applicant_9,33,Kolkata,Education Loan,Partner Referral,2025-09-22,750,78273,100,Private,West Bengal
+A0010,Applicant_10,52,Delhi,Personal Loan,Organic,2025-11-27,639,125039,100,Self-employed,Delhi
+A0011,Applicant_11,31,Mumbai,Business Loan,Direct Sales,2025-05-20,621,109612,86,Student/Unemployed,Maharashtra
+A0012,Applicant_12,34,Ahmedabad,Personal Loan,Google Ads,2025-01-21,611,91581,76,Self-employed,Gujarat
+A0013,Applicant_13,30,Ahmedabad,Personal Loan,Google Ads,2025-06-23,650,82060,78,Self-employed,Gujarat
+A0014,Applicant_14,48,Delhi,Business Loan,Organic,2025-02-04,614,96950,79,Self-employed,Delhi
+A0015,Applicant_15,48,Delhi,Personal Loan,Google Ads,2025-03-07,689,142968,92,Private,Delhi
+A0016,Applicant_16,36,Kolkata,Home Loan,Google Ads,2025-05-04,634,100818,100,Self-employed,West Bengal
+A0017,Applicant_17,54,Mumbai,Home Loan,Google Ads,2025-05-01,856,115465,100,Private,Maharashtra
+A0018,Applicant_18,46,Chennai,Business Loan,Organic,2025-07-11,718,117398,67,Self-employed,Tamil Nadu
+A0019,Applicant_19,45,Ahmedabad,Credit Card,Google Ads,2025-09-03,543,89539,100,Private,Gujarat
+A0020,Applicant_20,47,Pune,Personal Loan,Organic,2025-08-08,508,139320,98,Private,Maharashtra
+A0021,Applicant_21,28,Hyderabad,Personal Loan,Facebook Ads,2025-12-24,816,79896,85,Private,Telangana
+A0022,Applicant_22,46,Chennai,Personal Loan,Partner Referral,2025-05-15,821,63029,97,Government,Tamil Nadu
+A0023,Applicant_23,48,Kolkata,Credit Card,Organic,2025-05-03,584,123141,100,Student/Unemployed,West Bengal
+A0024,Applicant_24,52,Pune,Business Loan,Direct Sales,2025-09-05,614,80930,63,Government,Maharashtra
+A0025,Applicant_25,48,Hyderabad,Home Loan,Google Ads,2025-11-27,766,66844,100,Private,Telangana
+A0026,Applicant_26,34,Kolkata,Credit Card,Google Ads,2025-07-11,657,94194,75,Private,West Bengal
+A0027,Applicant_27,40,Pune,Home Loan,Google Ads,2025-04-22,710,132306,81,Private,Maharashtra
+A0028,Applicant_28,48,Hyderabad,Credit Card,Partner Referral,2025-12-25,671,61115,100,Student/Unemployed,Telangana
+A0029,Applicant_29,47,Pune,Home Loan,Google Ads,2025-01-04,760,311808,100,Student/Unemployed,Maharashtra
+A0030,Applicant_30,32,Hyderabad,Business Loan,Google Ads,2025-09-26,745,123530,100,Private,Telangana
+A0031,Applicant_31,48,Hyderabad,Credit Card,Direct Sales,2025-08-18,649,89246,83,Private,Telangana
+A0032,Applicant_32,34,Hyderabad,Business Loan,Facebook Ads,2025-12-01,568,126365,100,Private,Telangana
+A0033,Applicant_33,24,Mumbai,Education Loan,Partner Referral,2025-01-14,669,165241,84,Government,Maharashtra
+A0034,Applicant_34,34,Hyderabad,Personal Loan,Direct Sales,2025-02-28,597,170370,83,Self-employed,Telangana
+A0035,Applicant_35,38,Delhi,Credit Card,Google Ads,2025-08-11,655,77308,90,Self-employed,Delhi
+A0036,Applicant_36,46,Kolkata,Personal Loan,Organic,2025-07-18,641,77374,83,Self-employed,West Bengal
+A0037,Applicant_37,35,Hyderabad,Education Loan,Google Ads,2025-05-15,512,127481,85,Private,Telangana
+A0038,Applicant_38,33,Ahmedabad,Business Loan,Partner Referral,2025-08-19,741,164625,100,Private,Gujarat
+A0039,Applicant_39,32,Kolkata,Home Loan,Partner Referral,2025-02-18,736,128333,100,Private,West Bengal
+A0040,Applicant_40,29,Bengaluru,Personal Loan,Facebook Ads,2025-06-26,545,106217,65,Government,Karnataka
+A0041,Applicant_41,39,Bengaluru,Business Loan,Google Ads,2025-11-01,589,88288,66,Private,Karnataka
+A0042,Applicant_42,30,Delhi,Business Loan,Google Ads,2025-10-02,791,99996,60,Self-employed,Delhi
+A0043,Applicant_43,40,Chennai,Personal Loan,Organic,2025-03-27,470,66129,95,Private,Tamil Nadu
+A0044,Applicant_44,36,Ahmedabad,Business Loan,Facebook Ads,2025-04-04,634,90195,100,Self-employed,Gujarat
+A0045,Applicant_45,26,Pune,Business Loan,Google Ads,2025-09-07,755,137959,89,Private,Maharashtra
+A0046,Applicant_46,27,Pune,Credit Card,Google Ads,2025-12-22,744,108328,100,Student/Unemployed,Maharashtra
+A0047,Applicant_47,31,Delhi,Personal Loan,Organic,2025-09-03,656,85419,84,Private,Delhi
+A0048,Applicant_48,32,Ahmedabad,Personal Loan,Facebook Ads,2025-06-28,714,143427,99,Private,Gujarat
+A0049,Applicant_49,43,Delhi,Credit Card,Google Ads,2025-01-11,804,102482,100,Private,Delhi
+A0050,Applicant_50,33,Hyderabad,Credit Card,Google Ads,2025-12-04,703,178826,92,Self-employed,Telangana
+A0051,Applicant_51,36,Bengaluru,Personal Loan,Facebook Ads,2025-07-22,593,137099,97,Private,Karnataka
+A0052,Applicant_52,50,Chennai,Credit Card,Partner Referral,2025-12-26,616,186749,69,Self-employed,Tamil Nadu
+A0053,Applicant_53,32,Delhi,Credit Card,Partner Referral,2025-08-12,792,190594,100,Private,Delhi
+A0054,Applicant_54,23,Ahmedabad,Personal Loan,Facebook Ads,2025-05-06,803,138170,94,Private,Gujarat
+A0055,Applicant_55,40,Hyderabad,Personal Loan,Organic,2025-05-04,598,120319,60,Private,Telangana
+A0056,Applicant_56,44,Bengaluru,Business Loan,Partner Referral,2025-03-20,751,119484,95,Private,Karnataka
+A0057,Applicant_57,24,Pune,Credit Card,Partner Referral,2025-07-27,670,105109,100,Private,Maharashtra
+A0058,Applicant_58,23,Delhi,Personal Loan,Google Ads,2025-05-24,711,65480,84,Government,Delhi
+A0059,Applicant_59,33,Chennai,Personal Loan,Facebook Ads,2025-09-14,734,123249,98,Private,Tamil Nadu
+A0060,Applicant_60,32,Hyderabad,Education Loan,Google Ads,2025-10-04,669,128947,100,Private,Telangana
+A0061,Applicant_61,34,Bengaluru,Business Loan,Facebook Ads,2025-03-06,773,65731,69,Student/Unemployed,Karnataka
+A0062,Applicant_62,33,Hyderabad,Credit Card,Organic,2025-10-25,797,148231,67,Private,Telangana
+A0063,Applicant_63,54,Bengaluru,Business Loan,Organic,2025-07-15,760,147109,73,Student/Unemployed,Karnataka
+A0064,Applicant_64,49,Pune,Personal Loan,Facebook Ads,2025-03-16,737,98741,63,Private,Maharashtra
+A0065,Applicant_65,36,Delhi,Home Loan,Organic,2025-12-19,621,121173,60,Private,Delhi
+A0066,Applicant_66,49,Mumbai,Business Loan,Partner Referral,2025-10-07,690,74797,62,Self-employed,Maharashtra
+A0067,Applicant_67,37,Kolkata,Home Loan,Google Ads,2025-03-27,820,138166,63,Government,West Bengal
+A0068,Applicant_68,37,Mumbai,Credit Card,Google Ads,2025-04-17,655,52587,62,Private,Maharashtra
+A0069,Applicant_69,55,Ahmedabad,Personal Loan,Partner Referral,2025-09-03,612,120022,64,Self-employed,Gujarat
+A0070,Applicant_70,53,Pune,Personal Loan,Google Ads,2025-04-04,659,58279,74,Self-employed,Maharashtra
+A0071,Applicant_71,49,Bengaluru,Credit Card,Organic,2025-01-11,701,92642,92,Private,Karnataka
+A0072,Applicant_72,33,Hyderabad,Personal Loan,Organic,2025-05-22,647,59996,100,Government,Telangana
+A0073,Applicant_73,34,Hyderabad,Personal Loan,Facebook Ads,2025-12-12,706,64278,86,Government,Telangana
+A0074,Applicant_74,41,Delhi,Personal Loan,Google Ads,2025-09-09,662,157035,68,Government,Delhi
+A0075,Applicant_75,44,Bengaluru,Personal Loan,Organic,2025-04-05,779,93785,98,Government,Karnataka
+A0076,Applicant_76,23,Ahmedabad,Credit Card,Partner Referral,2025-06-11,433,133531,60,Student/Unemployed,Gujarat
+A0077,Applicant_77,26,Delhi,Home Loan,Google Ads,2025-01-01,605,56537,97,Private,Delhi
+A0078,Applicant_78,26,Hyderabad,Personal Loan,Google Ads,2025-11-01,739,47102,71,Private,Telangana
+A0079,Applicant_79,45,Mumbai,Business Loan,Facebook Ads,2025-08-14,736,141780,86,Government,Maharashtra
+A0080,Applicant_80,42,Hyderabad,Business Loan,Google Ads,2025-12-12,720,107347,70,Self-employed,Telangana
+A0081,Applicant_81,26,Chennai,Credit Card,Google Ads,2025-01-08,671,81346,89,Government,Tamil Nadu
+A0082,Applicant_82,41,Hyderabad,Personal Loan,Facebook Ads,2025-10-20,593,254595,82,Private,Telangana
+A0083,Applicant_83,55,Kolkata,Personal Loan,Google Ads,2025-01-20,644,68228,79,Government,West Bengal
+A0084,Applicant_84,29,Ahmedabad,Credit Card,Organic,2025-12-01,672,124371,96,Self-employed,Gujarat
+A0085,Applicant_85,49,Kolkata,Personal Loan,Partner Referral,2025-06-17,761,90110,87,Student/Unemployed,West Bengal
+A0086,Applicant_86,40,Mumbai,Education Loan,Facebook Ads,2025-07-25,664,71649,95,Self-employed,Maharashtra
+A0087,Applicant_87,51,Hyderabad,Personal Loan,Facebook Ads,2025-12-16,659,139541,93,Government,Telangana
+A0088,Applicant_88,25,Bengaluru,Personal Loan,Facebook Ads,2025-10-03,675,85234,100,Government,Karnataka
+A0089,Applicant_89,49,Chennai,Credit Card,Partner Referral,2025-11-22,693,72209,60,Self-employed,Tamil Nadu
+A0090,Applicant_90,42,Mumbai,Business Loan,Organic,2025-04-07,507,81256,69,Private,Maharashtra
+A0091,Applicant_91,49,Bengaluru,Credit Card,Direct Sales,2025-05-06,440,88806,98,Government,Karnataka
+A0092,Applicant_92,33,Hyderabad,Credit Card,Partner Referral,2025-12-14,712,146535,89,Private,Telangana
+A0093,Applicant_93,46,Ahmedabad,Personal Loan,Partner Referral,2025-11-04,722,100158,84,Government,Gujarat
+A0094,Applicant_94,38,Hyderabad,Personal Loan,Direct Sales,2025-12-06,597,63606,72,Student/Unemployed,Telangana
+A0095,Applicant_95,26,Bengaluru,Credit Card,Partner Referral,2025-05-16,663,69841,72,Self-employed,Karnataka
+A0096,Applicant_96,35,Kolkata,Personal Loan,Partner Referral,2025-09-10,603,100494,91,Self-employed,West Bengal
+A0097,Applicant_97,33,Hyderabad,Credit Card,Google Ads,2025-08-10,611,47728,92,Private,Telangana
+A0098,Applicant_98,54,Delhi,Personal Loan,Google Ads,2025-04-20,662,67517,68,Student/Unemployed,Delhi
+A0099,Applicant_99,49,Chennai,Personal Loan,Facebook Ads,2025-03-19,721,165643,86,Private,Tamil Nadu
+A0100,Applicant_100,27,Ahmedabad,Personal Loan,Partner Referral,2025-01-14,740,117545,100,Private,Gujarat
+A0101,Applicant_101,22,Mumbai,Personal Loan,Facebook Ads,2025-04-28,789,66680,71,Private,Maharashtra
+A0102,Applicant_102,34,Hyderabad,Home Loan,Partner Referral,2025-02-05,633,106319,85,Student/Unemployed,Telangana
+A0103,Applicant_103,34,Delhi,Credit Card,Partner Referral,2025-02-20,648,104618,88,Self-employed,Delhi
+A0104,Applicant_104,41,Chennai,Personal Loan,Organic,2025-07-11,649,88885,93,Government,Tamil Nadu
+A0105,Applicant_105,52,Hyderabad,Business Loan,Google Ads,2025-09-20,645,132933,96,Self-employed,Telangana
+A0106,Applicant_106,42,Bengaluru,Personal Loan,Google Ads,2025-12-18,665,58443,75,Government,Karnataka
+A0107,Applicant_107,55,Chennai,Home Loan,Direct Sales,2025-10-14,670,77378,78,Private,Tamil Nadu
+A0108,Applicant_108,33,Pune,Credit Card,Direct Sales,2025-12-17,795,114111,75,Private,Maharashtra
+A0109,Applicant_109,23,Bengaluru,Credit Card,Facebook Ads,2025-10-19,781,103199,98,Government,Karnataka
+A0110,Applicant_110,26,Bengaluru,Personal Loan,Organic,2025-09-11,753,134048,92,Self-employed,Karnataka
+A0111,Applicant_111,33,Pune,Education Loan,Facebook Ads,2025-09-11,724,49222,100,Private,Maharashtra
+A0112,Applicant_112,40,Mumbai,Credit Card,Partner Referral,2025-01-22,695,170128,94,Private,Maharashtra
+A0113,Applicant_113,24,Delhi,Home Loan,Google Ads,2025-03-21,681,157628,67,Self-employed,Delhi
+A0114,Applicant_114,45,Ahmedabad,Personal Loan,Google Ads,2025-10-21,641,87314,62,Self-employed,Gujarat
+A0115,Applicant_115,35,Mumbai,Credit Card,Google Ads,2025-06-05,735,56082,60,Private,Maharashtra
+A0116,Applicant_116,45,Bengaluru,Personal Loan,Facebook Ads,2025-07-11,813,88421,91,Student/Unemployed,Karnataka
+A0117,Applicant_117,39,Hyderabad,Business Loan,Facebook Ads,2025-07-05,785,77715,100,Self-employed,Telangana
+A0118,Applicant_118,40,Delhi,Personal Loan,Partner Referral,2025-12-22,740,83589,71,Private,Delhi
+A0119,Applicant_119,54,Bengaluru,Credit Card,Partner Referral,2025-09-09,556,83336,72,Private,Karnataka
+A0120,Applicant_120,38,Delhi,Personal Loan,Google Ads,2025-05-14,670,119604,75,Government,Delhi
+A0121,Applicant_121,23,Pune,Credit Card,Organic,2025-08-08,616,121523,83,Self-employed,Maharashtra
+A0122,Applicant_122,37,Hyderabad,Business Loan,Organic,2025-09-02,659,44730,75,Government,Telangana
+A0123,Applicant_123,44,Mumbai,Personal Loan,Partner Referral,2025-09-05,758,151934,68,Government,Maharashtra
+A0124,Applicant_124,24,Pune,Education Loan,Direct Sales,2025-02-01,651,91588,78,Private,Maharashtra
+A0125,Applicant_125,50,Bengaluru,Credit Card,Partner Referral,2025-04-21,638,114941,94,Private,Karnataka
+A0126,Applicant_126,35,Bengaluru,Business Loan,Facebook Ads,2025-12-02,632,137679,76,Private,Karnataka
+A0127,Applicant_127,33,Ahmedabad,Credit Card,Google Ads,2025-03-28,668,58734,61,Private,Gujarat
+A0128,Applicant_128,23,Hyderabad,Home Loan,Facebook Ads,2025-12-27,734,119160,75,Private,Telangana
+A0129,Applicant_129,37,Bengaluru,Personal Loan,Organic,2025-10-13,532,106332,65,Government,Karnataka
+A0130,Applicant_130,30,Kolkata,Credit Card,Direct Sales,2025-05-19,724,95093,72,Private,West Bengal
+A0131,Applicant_131,43,Bengaluru,Personal Loan,Partner Referral,2025-10-27,641,161364,92,Private,Karnataka
+A0132,Applicant_132,38,Ahmedabad,Personal Loan,Partner Referral,2025-03-17,627,198251,88,Private,Gujarat
+A0133,Applicant_133,48,Ahmedabad,Personal Loan,Partner Referral,2025-12-09,622,143780,64,Government,Gujarat
+A0134,Applicant_134,33,Bengaluru,Education Loan,Google Ads,2025-01-23,824,59100,73,Private,Karnataka
+A0135,Applicant_135,32,Bengaluru,Personal Loan,Google Ads,2025-09-28,718,73981,82,Private,Karnataka
+A0136,Applicant_136,44,Ahmedabad,Personal Loan,Google Ads,2025-07-06,744,175313,65,Private,Gujarat
+A0137,Applicant_137,22,Delhi,Home Loan,Google Ads,2025-03-18,822,148842,81,Self-employed,Delhi
+A0138,Applicant_138,42,Kolkata,Business Loan,Google Ads,2025-12-21,653,131773,88,Self-employed,West Bengal
+A0139,Applicant_139,54,Bengaluru,Personal Loan,Facebook Ads,2025-07-18,890,163430,74,Private,Karnataka
+A0140,Applicant_140,35,Kolkata,Credit Card,Google Ads,2025-09-04,858,157339,86,Private,West Bengal
+A0141,Applicant_141,49,Pune,Credit Card,Google Ads,2025-09-11,585,89173,88,Private,Maharashtra
+A0142,Applicant_142,27,Mumbai,Personal Loan,Google Ads,2025-04-21,738,68472,90,Private,Maharashtra
+A0143,Applicant_143,32,Ahmedabad,Credit Card,Partner Referral,2025-04-23,737,46138,80,Self-employed,Gujarat
+A0144,Applicant_144,27,Pune,Business Loan,Direct Sales,2025-03-02,676,126379,100,Private,Maharashtra
+A0145,Applicant_145,46,Kolkata,Credit Card,Organic,2025-04-24,533,124570,99,Private,West Bengal
+A0146,Applicant_146,33,Bengaluru,Education Loan,Google Ads,2025-11-18,755,145460,82,Government,Karnataka
+A0147,Applicant_147,42,Ahmedabad,Education Loan,Google Ads,2025-05-24,551,56702,63,Self-employed,Gujarat
+A0148,Applicant_148,52,Delhi,Education Loan,Facebook Ads,2025-10-12,774,158771,69,Private,Delhi
+A0149,Applicant_149,50,Kolkata,Credit Card,Organic,2025-08-06,599,59222,94,Private,West Bengal
+A0150,Applicant_150,50,Hyderabad,Business Loan,Facebook Ads,2025-10-15,761,46139,90,Government,Telangana
+A0151,Applicant_151,34,Kolkata,Credit Card,Facebook Ads,2025-02-12,737,52159,100,Private,West Bengal
+A0152,Applicant_152,25,Pune,Business Loan,Google Ads,2025-12-07,569,104463,90,Private,Maharashtra
+A0153,Applicant_153,22,Ahmedabad,Personal Loan,Partner Referral,2025-02-05,736,132674,72,Self-employed,Gujarat
+A0154,Applicant_154,38,Chennai,Business Loan,Google Ads,2025-01-12,694,70821,78,Private,Tamil Nadu
+A0155,Applicant_155,34,Bengaluru,Credit Card,Organic,2025-01-07,618,109833,63,Government,Karnataka
+A0156,Applicant_156,35,Chennai,Personal Loan,Facebook Ads,2025-09-25,737,69691,73,Government,Tamil Nadu
+A0157,Applicant_157,44,Kolkata,Personal Loan,Facebook Ads,2025-06-12,626,78105,88,Private,West Bengal
+A0158,Applicant_158,23,Hyderabad,Home Loan,Google Ads,2025-11-15,685,67951,96,Self-employed,Telangana
+A0159,Applicant_159,35,Bengaluru,Personal Loan,Facebook Ads,2025-07-26,679,107550,97,Self-employed,Karnataka
+A0160,Applicant_160,43,Pune,Personal Loan,Partner Referral,2025-03-23,721,118698,100,Private,Maharashtra
+A0161,Applicant_161,52,Hyderabad,Credit Card,Google Ads,2025-11-16,580,101335,100,Private,Telangana
+A0162,Applicant_162,43,Mumbai,Personal Loan,Organic,2025-02-01,715,75100,62,Self-employed,Maharashtra
+A0163,Applicant_163,22,Pune,Education Loan,Partner Referral,2025-03-12,648,172818,100,Private,Maharashtra
+A0164,Applicant_164,42,Hyderabad,Personal Loan,Facebook Ads,2025-12-09,522,235281,100,Private,Telangana
+A0165,Applicant_165,41,Chennai,Personal Loan,Facebook Ads,2025-09-03,777,87575,83,Private,Tamil Nadu
+A0166,Applicant_166,34,Mumbai,Personal Loan,Facebook Ads,2025-02-12,810,67302,85,Student/Unemployed,Maharashtra
+A0167,Applicant_167,37,Chennai,Personal Loan,Google Ads,2025-01-27,722,56700,72,Self-employed,Tamil Nadu
+A0168,Applicant_168,32,Ahmedabad,Personal Loan,Google Ads,2025-11-01,806,76628,100,Self-employed,Gujarat
+A0169,Applicant_169,39,Ahmedabad,Home Loan,Google Ads,2025-08-24,749,107872,88,Private,Gujarat
+A0170,Applicant_170,25,Bengaluru,Credit Card,Google Ads,2025-03-02,651,79826,94,Private,Karnataka
+A0171,Applicant_171,25,Delhi,Personal Loan,Google Ads,2025-03-10,883,75850,83,Private,Delhi
+A0172,Applicant_172,42,Chennai,Credit Card,Facebook Ads,2025-04-02,723,130407,87,Private,Tamil Nadu
+A0173,Applicant_173,27,Mumbai,Personal Loan,Google Ads,2025-09-06,773,154761,96,Self-employed,Maharashtra
+A0174,Applicant_174,42,Chennai,Personal Loan,Facebook Ads,2025-08-13,593,99066,75,Government,Tamil Nadu
+A0175,Applicant_175,35,Chennai,Personal Loan,Direct Sales,2025-07-27,735,112592,98,Private,Tamil Nadu
+A0176,Applicant_176,50,Chennai,Business Loan,Google Ads,2025-04-25,626,82600,83,Government,Tamil Nadu
+A0177,Applicant_177,43,Chennai,Personal Loan,Organic,2025-08-26,677,63247,69,Student/Unemployed,Tamil Nadu
+A0178,Applicant_178,33,Bengaluru,Credit Card,Organic,2025-01-07,678,125950,77,Private,Karnataka
+A0179,Applicant_179,26,Bengaluru,Personal Loan,Partner Referral,2025-02-06,725,121987,76,Private,Karnataka
+A0180,Applicant_180,26,Mumbai,Personal Loan,Organic,2025-02-01,609,51707,88,Private,Maharashtra
+A0181,Applicant_181,45,Pune,Credit Card,Direct Sales,2025-03-15,708,74515,100,Private,Maharashtra
+A0182,Applicant_182,52,Delhi,Personal Loan,Organic,2025-04-17,712,186734,60,Government,Delhi
+A0183,Applicant_183,33,Pune,Business Loan,Direct Sales,2025-12-10,696,90734,63,Private,Maharashtra
+A0184,Applicant_184,35,Bengaluru,Credit Card,Google Ads,2025-11-07,621,67943,100,Government,Karnataka
+A0185,Applicant_185,51,Chennai,Personal Loan,Facebook Ads,2025-02-09,783,37394,63,Government,Tamil Nadu
+A0186,Applicant_186,29,Chennai,Home Loan,Google Ads,2025-01-06,665,159621,100,Student/Unemployed,Tamil Nadu
+A0187,Applicant_187,34,Delhi,Business Loan,Organic,2025-03-06,599,96437,77,Self-employed,Delhi
+A0188,Applicant_188,27,Hyderabad,Credit Card,Partner Referral,2025-04-07,658,124490,100,Self-employed,Telangana
+A0189,Applicant_189,50,Bengaluru,Credit Card,Partner Referral,2025-11-20,796,83149,80,Self-employed,Karnataka
+A0190,Applicant_190,55,Hyderabad,Business Loan,Google Ads,2025-08-05,599,76315,95,Private,Telangana
+A0191,Applicant_191,44,Kolkata,Business Loan,Partner Referral,2025-08-25,836,217949,90,Private,West Bengal
+A0192,Applicant_192,30,Mumbai,Personal Loan,Facebook Ads,2025-02-28,714,126538,100,Government,Maharashtra
+A0193,Applicant_193,55,Chennai,Home Loan,Organic,2025-03-17,630,148391,96,Self-employed,Tamil Nadu
+A0194,Applicant_194,23,Hyderabad,Business Loan,Partner Referral,2025-05-13,660,70466,84,Private,Telangana
+A0195,Applicant_195,26,Bengaluru,Personal Loan,Google Ads,2025-10-07,700,87630,63,Government,Karnataka
+A0196,Applicant_196,30,Pune,Credit Card,Partner Referral,2025-03-21,697,97682,93,Private,Maharashtra
+A0197,Applicant_197,32,Kolkata,Credit Card,Google Ads,2025-06-12,708,104029,65,Self-employed,West Bengal
+A0198,Applicant_198,39,Hyderabad,Credit Card,Google Ads,2025-04-20,830,133397,62,Government,Telangana
+A0199,Applicant_199,30,Kolkata,Business Loan,Organic,2025-08-09,653,122356,65,Student/Unemployed,West Bengal
+A0200,Applicant_200,35,Delhi,Credit Card,Facebook Ads,2025-10-10,633,98654,100,Private,Delhi
+A0201,Applicant_201,23,Hyderabad,Credit Card,Facebook Ads,2025-06-01,599,65649,61,Private,Telangana
+A0202,Applicant_202,39,Delhi,Credit Card,Google Ads,2025-09-03,691,56266,94,Self-employed,Delhi
+A0203,Applicant_203,45,Delhi,Personal Loan,Partner Referral,2025-04-05,691,84922,100,Government,Delhi
+A0204,Applicant_204,52,Mumbai,Credit Card,Partner Referral,2025-02-20,684,131679,75,Self-employed,Maharashtra
+A0205,Applicant_205,55,Ahmedabad,Home Loan,Google Ads,2025-12-16,760,116519,74,Private,Gujarat
+A0206,Applicant_206,45,Kolkata,Education Loan,Facebook Ads,2025-04-12,610,127621,87,Private,West Bengal
+A0207,Applicant_207,29,Bengaluru,Personal Loan,Facebook Ads,2025-03-24,797,112262,78,Private,Karnataka
+A0208,Applicant_208,36,Chennai,Personal Loan,Google Ads,2025-10-16,529,59900,71,Private,Tamil Nadu
+A0209,Applicant_209,51,Ahmedabad,Credit Card,Google Ads,2025-05-28,707,87583,100,Private,Gujarat
+A0210,Applicant_210,27,Mumbai,Credit Card,Google Ads,2025-07-06,863,81478,99,Private,Maharashtra
+A0211,Applicant_211,35,Delhi,Business Loan,Facebook Ads,2025-10-14,661,123297,61,Private,Delhi
+A0212,Applicant_212,26,Mumbai,Home Loan,Partner Referral,2025-06-26,489,140758,67,Self-employed,Maharashtra
+A0213,Applicant_213,26,Mumbai,Business Loan,Google Ads,2025-07-08,660,56135,82,Private,Maharashtra
+A0214,Applicant_214,49,Pune,Business Loan,Facebook Ads,2025-10-20,647,157581,72,Government,Maharashtra
+A0215,Applicant_215,36,Delhi,Personal Loan,Google Ads,2025-03-14,702,33040,87,Private,Delhi
+A0216,Applicant_216,46,Pune,Business Loan,Google Ads,2025-06-03,716,87232,95,Government,Maharashtra
+A0217,Applicant_217,55,Kolkata,Credit Card,Organic,2025-11-18,697,59227,100,Private,West Bengal
+A0218,Applicant_218,25,Ahmedabad,Personal Loan,Facebook Ads,2025-11-07,759,146418,93,Private,Gujarat
+A0219,Applicant_219,52,Ahmedabad,Home Loan,Google Ads,2025-01-07,691,99261,94,Private,Gujarat
+A0220,Applicant_220,32,Ahmedabad,Personal Loan,Google Ads,2025-03-21,770,120092,79,Private,Gujarat
+A0221,Applicant_221,26,Pune,Personal Loan,Google Ads,2025-10-25,659,91928,98,Private,Maharashtra
+A0222,Applicant_222,48,Chennai,Business Loan,Facebook Ads,2025-09-13,717,206547,75,Self-employed,Tamil Nadu
+A0223,Applicant_223,22,Delhi,Home Loan,Partner Referral,2025-06-18,642,83157,72,Student/Unemployed,Delhi
+A0224,Applicant_224,37,Mumbai,Personal Loan,Google Ads,2025-08-10,744,80166,100,Self-employed,Maharashtra
+A0225,Applicant_225,32,Ahmedabad,Business Loan,Facebook Ads,2025-01-03,606,64918,98,Self-employed,Gujarat
+A0226,Applicant_226,55,Bengaluru,Credit Card,Direct Sales,2025-12-11,796,70276,72,Private,Karnataka
+A0227,Applicant_227,24,Bengaluru,Business Loan,Google Ads,2025-08-06,661,54535,100,Private,Karnataka
+A0228,Applicant_228,43,Ahmedabad,Personal Loan,Google Ads,2025-01-07,674,84163,78,Self-employed,Gujarat
+A0229,Applicant_229,24,Ahmedabad,Credit Card,Facebook Ads,2025-04-20,666,83449,76,Government,Gujarat
+A0230,Applicant_230,35,Delhi,Home Loan,Facebook Ads,2025-03-23,683,91899,88,Self-employed,Delhi
+A0231,Applicant_231,54,Kolkata,Credit Card,Google Ads,2025-02-15,663,74821,76,Self-employed,West Bengal
+A0232,Applicant_232,25,Delhi,Education Loan,Facebook Ads,2025-09-05,626,138929,98,Government,Delhi
+A0233,Applicant_233,30,Hyderabad,Personal Loan,Partner Referral,2025-11-05,670,159078,100,Government,Telangana
+A0234,Applicant_234,34,Kolkata,Personal Loan,Google Ads,2025-07-15,646,78838,85,Student/Unemployed,West Bengal
+A0235,Applicant_235,55,Mumbai,Business Loan,Partner Referral,2025-08-21,765,93284,100,Private,Maharashtra
+A0236,Applicant_236,36,Pune,Home Loan,Partner Referral,2025-11-26,656,85944,100,Self-employed,Maharashtra
+A0237,Applicant_237,49,Delhi,Personal Loan,Organic,2025-09-01,792,100987,74,Private,Delhi
+A0238,Applicant_238,45,Ahmedabad,Personal Loan,Google Ads,2025-04-25,732,153245,92,Self-employed,Gujarat
+A0239,Applicant_239,31,Delhi,Credit Card,Google Ads,2025-02-26,715,64859,83,Government,Delhi
+A0240,Applicant_240,42,Bengaluru,Personal Loan,Google Ads,2025-12-10,710,166467,87,Private,Karnataka
+A0241,Applicant_241,37,Mumbai,Home Loan,Organic,2025-11-02,750,108564,76,Government,Maharashtra
+A0242,Applicant_242,55,Ahmedabad,Personal Loan,Facebook Ads,2025-02-10,639,142948,82,Self-employed,Gujarat
+A0243,Applicant_243,36,Kolkata,Business Loan,Direct Sales,2025-03-24,533,152848,72,Self-employed,West Bengal
+A0244,Applicant_244,42,Mumbai,Personal Loan,Direct Sales,2025-09-09,782,69992,94,Self-employed,Maharashtra
+A0245,Applicant_245,53,Chennai,Home Loan,Google Ads,2025-12-06,688,48565,89,Government,Tamil Nadu
+A0246,Applicant_246,53,Hyderabad,Personal Loan,Partner Referral,2025-11-04,676,77919,69,Government,Telangana
+A0247,Applicant_247,26,Bengaluru,Credit Card,Google Ads,2025-04-12,575,109928,67,Private,Karnataka
+A0248,Applicant_248,50,Ahmedabad,Business Loan,Facebook Ads,2025-03-07,811,144902,95,Government,Gujarat
+A0249,Applicant_249,29,Kolkata,Business Loan,Google Ads,2025-01-19,647,177758,66,Government,West Bengal
+A0250,Applicant_250,41,Chennai,Personal Loan,Google Ads,2025-05-24,754,224313,86,Private,Tamil Nadu
+A0251,Applicant_251,26,Bengaluru,Personal Loan,Organic,2025-06-26,658,145667,85,Private,Karnataka
+A0252,Applicant_252,33,Chennai,Home Loan,Google Ads,2025-04-23,833,46438,95,Private,Tamil Nadu
+A0253,Applicant_253,24,Bengaluru,Business Loan,Google Ads,2025-12-26,741,64299,93,Government,Karnataka
+A0254,Applicant_254,50,Ahmedabad,Personal Loan,Organic,2025-05-23,630,102154,100,Government,Gujarat
+A0255,Applicant_255,37,Ahmedabad,Personal Loan,Facebook Ads,2025-12-27,707,197967,95,Self-employed,Gujarat
+A0256,Applicant_256,28,Chennai,Business Loan,Partner Referral,2025-06-02,696,99275,95,Private,Tamil Nadu
+A0257,Applicant_257,47,Bengaluru,Personal Loan,Organic,2025-03-08,629,64824,80,Student/Unemployed,Karnataka
+A0258,Applicant_258,44,Chennai,Business Loan,Direct Sales,2025-08-19,588,139585,100,Government,Tamil Nadu
+A0259,Applicant_259,50,Chennai,Business Loan,Google Ads,2025-05-13,611,189930,73,Private,Tamil Nadu
+A0260,Applicant_260,53,Pune,Business Loan,Partner Referral,2025-10-20,732,165863,100,Government,Maharashtra
+A0261,Applicant_261,45,Delhi,Business Loan,Partner Referral,2025-04-19,667,181352,82,Self-employed,Delhi
+A0262,Applicant_262,50,Hyderabad,Credit Card,Facebook Ads,2025-09-10,653,99206,88,Private,Telangana
+A0263,Applicant_263,38,Chennai,Personal Loan,Google Ads,2025-03-10,564,57149,100,Private,Tamil Nadu
+A0264,Applicant_264,34,Ahmedabad,Personal Loan,Organic,2025-08-28,629,117619,64,Government,Gujarat
+A0265,Applicant_265,47,Delhi,Credit Card,Organic,2025-02-15,710,134413,85,Government,Delhi
+A0266,Applicant_266,53,Bengaluru,Business Loan,Google Ads,2025-10-18,701,51650,88,Private,Karnataka
+A0267,Applicant_267,28,Bengaluru,Credit Card,Facebook Ads,2025-01-11,637,82783,94,Private,Karnataka
+A0268,Applicant_268,37,Hyderabad,Business Loan,Google Ads,2025-11-09,717,136946,89,Government,Telangana
+A0269,Applicant_269,29,Ahmedabad,Credit Card,Google Ads,2025-02-04,621,54549,93,Private,Gujarat
+A0270,Applicant_270,34,Chennai,Business Loan,Partner Referral,2025-11-21,716,171211,99,Government,Tamil Nadu
+A0271,Applicant_271,44,Chennai,Personal Loan,Facebook Ads,2025-03-10,791,86333,91,Self-employed,Tamil Nadu
+A0272,Applicant_272,45,Bengaluru,Personal Loan,Partner Referral,2025-06-09,664,77399,100,Private,Karnataka
+A0273,Applicant_273,40,Pune,Personal Loan,Google Ads,2025-07-21,779,92881,85,Self-employed,Maharashtra
+A0274,Applicant_274,27,Hyderabad,Personal Loan,Google Ads,2025-10-13,736,100192,71,Private,Telangana
+A0275,Applicant_275,53,Bengaluru,Credit Card,Google Ads,2025-09-04,753,192710,65,Private,Karnataka
+A0276,Applicant_276,51,Ahmedabad,Credit Card,Organic,2025-06-03,667,109608,69,Private,Gujarat
+A0277,Applicant_277,42,Ahmedabad,Personal Loan,Facebook Ads,2025-08-20,678,92557,76,Self-employed,Gujarat
+A0278,Applicant_278,52,Chennai,Credit Card,Partner Referral,2025-05-04,624,59978,78,Government,Tamil Nadu
+A0279,Applicant_279,53,Delhi,Home Loan,Facebook Ads,2025-05-06,480,98874,93,Private,Delhi
+A0280,Applicant_280,29,Ahmedabad,Credit Card,Google Ads,2025-01-20,668,135546,97,Government,Gujarat
+A0281,Applicant_281,22,Mumbai,Home Loan,Organic,2025-01-14,655,48787,87,Government,Maharashtra
+A0282,Applicant_282,46,Pune,Personal Loan,Google Ads,2025-02-18,733,253116,100,Private,Maharashtra
+A0283,Applicant_283,49,Mumbai,Credit Card,Google Ads,2025-08-07,646,135743,89,Private,Maharashtra
+A0284,Applicant_284,22,Kolkata,Credit Card,Facebook Ads,2025-05-02,768,64077,96,Private,West Bengal
+A0285,Applicant_285,24,Delhi,Education Loan,Organic,2025-07-19,603,122070,74,Self-employed,Delhi
+A0286,Applicant_286,44,Chennai,Personal Loan,Google Ads,2025-11-17,623,56301,74,Private,Tamil Nadu
+A0287,Applicant_287,55,Mumbai,Credit Card,Partner Referral,2025-05-23,702,243888,90,Government,Maharashtra
+A0288,Applicant_288,44,Delhi,Personal Loan,Google Ads,2025-11-20,553,69159,93,Private,Delhi
+A0289,Applicant_289,33,Kolkata,Credit Card,Organic,2025-08-04,716,76279,90,Private,West Bengal
+A0290,Applicant_290,26,Delhi,Personal Loan,Google Ads,2025-08-13,642,88328,99,Private,Delhi
+A0291,Applicant_291,23,Pune,Personal Loan,Partner Referral,2025-03-10,643,88119,91,Government,Maharashtra
+A0292,Applicant_292,25,Bengaluru,Personal Loan,Facebook Ads,2025-10-27,628,134483,100,Private,Karnataka
+A0293,Applicant_293,22,Pune,Business Loan,Organic,2025-01-05,644,74328,70,Government,Maharashtra
+A0294,Applicant_294,26,Pune,Personal Loan,Google Ads,2025-02-05,694,129706,66,Private,Maharashtra
+A0295,Applicant_295,34,Hyderabad,Credit Card,Google Ads,2025-11-18,705,119488,89,Self-employed,Telangana
+A0296,Applicant_296,30,Bengaluru,Personal Loan,Google Ads,2025-09-05,779,43218,94,Private,Karnataka
+A0297,Applicant_297,47,Bengaluru,Business Loan,Partner Referral,2025-09-22,580,66600,76,Private,Karnataka
+A0298,Applicant_298,46,Ahmedabad,Home Loan,Facebook Ads,2025-04-04,576,102585,62,Self-employed,Gujarat
+A0299,Applicant_299,55,Ahmedabad,Personal Loan,Google Ads,2025-10-22,682,156409,100,Private,Gujarat
+A0300,Applicant_300,28,Bengaluru,Personal Loan,Google Ads,2025-05-08,665,60701,94,Private,Karnataka
+A0301,Applicant_301,52,Ahmedabad,Credit Card,Facebook Ads,2025-09-14,798,161761,98,Private,Gujarat
+A0302,Applicant_302,35,Hyderabad,Personal Loan,Partner Referral,2025-12-27,703,208518,79,Self-employed,Telangana
+A0303,Applicant_303,54,Bengaluru,Personal Loan,Facebook Ads,2025-06-01,900,78707,100,Government,Karnataka
+A0304,Applicant_304,38,Chennai,Personal Loan,Partner Referral,2025-07-07,632,140755,77,Private,Tamil Nadu
+A0305,Applicant_305,49,Delhi,Business Loan,Organic,2025-02-23,656,140185,69,Government,Delhi
+A0306,Applicant_306,49,Chennai,Home Loan,Facebook Ads,2025-06-17,747,80707,69,Private,Tamil Nadu
+A0307,Applicant_307,30,Delhi,Business Loan,Partner Referral,2025-01-23,769,138642,77,Private,Delhi
+A0308,Applicant_308,28,Hyderabad,Personal Loan,Facebook Ads,2025-10-08,660,159230,65,Private,Telangana
+A0309,Applicant_309,37,Bengaluru,Credit Card,Direct Sales,2025-07-08,900,137283,91,Private,Karnataka
+A0310,Applicant_310,55,Chennai,Credit Card,Organic,2025-08-05,571,89555,66,Private,Tamil Nadu
+A0311,Applicant_311,26,Kolkata,Personal Loan,Partner Referral,2025-07-07,647,73590,75,Government,West Bengal
+A0312,Applicant_312,27,Mumbai,Business Loan,Google Ads,2025-03-11,730,218457,93,Self-employed,Maharashtra
+A0313,Applicant_313,43,Kolkata,Personal Loan,Partner Referral,2025-04-24,701,67316,78,Self-employed,West Bengal
+A0314,Applicant_314,48,Kolkata,Credit Card,Partner Referral,2025-07-04,725,61934,75,Student/Unemployed,West Bengal
+A0315,Applicant_315,26,Delhi,Personal Loan,Facebook Ads,2025-02-24,754,109835,100,Student/Unemployed,Delhi
+A0316,Applicant_316,44,Pune,Credit Card,Organic,2025-01-11,639,73054,61,Private,Maharashtra
+A0317,Applicant_317,22,Chennai,Personal Loan,Facebook Ads,2025-01-09,716,160183,63,Private,Tamil Nadu
+A0318,Applicant_318,32,Ahmedabad,Business Loan,Partner Referral,2025-07-21,791,106069,61,Student/Unemployed,Gujarat
+A0319,Applicant_319,41,Chennai,Credit Card,Partner Referral,2025-12-21,705,92129,88,Government,Tamil Nadu
+A0320,Applicant_320,25,Mumbai,Credit Card,Google Ads,2025-02-07,606,71683,86,Government,Maharashtra
+A0321,Applicant_321,23,Pune,Credit Card,Partner Referral,2025-11-24,790,74769,88,Private,Maharashtra
+A0322,Applicant_322,45,Hyderabad,Personal Loan,Google Ads,2025-12-02,804,78267,80,Private,Telangana
+A0323,Applicant_323,48,Hyderabad,Credit Card,Facebook Ads,2025-06-01,549,78375,64,Private,Telangana
+A0324,Applicant_324,47,Pune,Personal Loan,Google Ads,2025-07-05,706,92360,99,Government,Maharashtra
+A0325,Applicant_325,26,Kolkata,Home Loan,Google Ads,2025-06-14,722,236705,77,Private,West Bengal
+A0326,Applicant_326,32,Kolkata,Credit Card,Direct Sales,2025-09-12,704,98329,79,Self-employed,West Bengal
+A0327,Applicant_327,31,Bengaluru,Personal Loan,Google Ads,2025-01-22,640,90298,81,Self-employed,Karnataka
+A0328,Applicant_328,47,Chennai,Credit Card,Google Ads,2025-02-26,811,157455,76,Government,Tamil Nadu
+A0329,Applicant_329,24,Mumbai,Personal Loan,Google Ads,2025-05-05,812,109287,86,Private,Maharashtra
+A0330,Applicant_330,51,Hyderabad,Education Loan,Google Ads,2025-02-15,631,101863,85,Private,Telangana
+A0331,Applicant_331,35,Hyderabad,Business Loan,Partner Referral,2025-07-18,661,175751,78,Self-employed,Telangana
+A0332,Applicant_332,44,Bengaluru,Personal Loan,Organic,2025-08-06,741,47213,96,Self-employed,Karnataka
+A0333,Applicant_333,55,Bengaluru,Personal Loan,Organic,2025-03-19,587,88689,65,Government,Karnataka
+A0334,Applicant_334,25,Mumbai,Credit Card,Google Ads,2025-02-11,818,75603,100,Private,Maharashtra
+A0335,Applicant_335,35,Delhi,Personal Loan,Facebook Ads,2025-05-23,694,116537,94,Private,Delhi
+A0336,Applicant_336,38,Mumbai,Personal Loan,Partner Referral,2025-08-27,723,126425,73,Private,Maharashtra
+A0337,Applicant_337,54,Chennai,Business Loan,Partner Referral,2025-01-26,636,146142,94,Student/Unemployed,Tamil Nadu
+A0338,Applicant_338,45,Mumbai,Home Loan,Direct Sales,2025-12-02,629,142989,100,Self-employed,Maharashtra
+A0339,Applicant_339,29,Bengaluru,Credit Card,Organic,2025-06-26,652,82538,86,Government,Karnataka
+A0340,Applicant_340,28,Hyderabad,Personal Loan,Facebook Ads,2025-01-15,674,71082,96,Government,Telangana
+A0341,Applicant_341,36,Chennai,Personal Loan,Partner Referral,2025-06-07,714,224566,82,Private,Tamil Nadu
+A0342,Applicant_342,55,Hyderabad,Personal Loan,Partner Referral,2025-04-06,503,114399,67,Private,Telangana
+A0343,Applicant_343,52,Kolkata,Education Loan,Partner Referral,2025-09-22,491,116517,68,Self-employed,West Bengal
+A0344,Applicant_344,44,Mumbai,Home Loan,Facebook Ads,2025-09-07,512,75065,69,Private,Maharashtra
+A0345,Applicant_345,48,Pune,Home Loan,Partner Referral,2025-07-28,693,57291,100,Self-employed,Maharashtra
+A0346,Applicant_346,54,Bengaluru,Credit Card,Google Ads,2025-06-03,689,127762,97,Private,Karnataka
+A0347,Applicant_347,45,Pune,Personal Loan,Partner Referral,2025-05-21,742,58204,83,Student/Unemployed,Maharashtra
+A0348,Applicant_348,32,Bengaluru,Business Loan,Facebook Ads,2025-04-02,741,79880,94,Private,Karnataka
+A0349,Applicant_349,37,Pune,Credit Card,Facebook Ads,2025-09-21,722,153694,82,Private,Maharashtra
+A0350,Applicant_350,47,Chennai,Credit Card,Organic,2025-08-10,636,118534,100,Private,Tamil Nadu
+A0351,Applicant_351,38,Kolkata,Business Loan,Google Ads,2025-07-15,620,62528,62,Private,West Bengal
+A0352,Applicant_352,35,Hyderabad,Business Loan,Facebook Ads,2025-04-09,773,56661,95,Private,Telangana
+A0353,Applicant_353,53,Bengaluru,Credit Card,Partner Referral,2025-05-13,773,147499,100,Student/Unemployed,Karnataka
+A0354,Applicant_354,52,Delhi,Credit Card,Google Ads,2025-04-14,579,80972,71,Government,Delhi
+A0355,Applicant_355,45,Hyderabad,Business Loan,Facebook Ads,2025-07-14,675,58928,61,Student/Unemployed,Telangana
+A0356,Applicant_356,30,Pune,Education Loan,Direct Sales,2025-04-05,680,78375,100,Government,Maharashtra
+A0357,Applicant_357,51,Ahmedabad,Education Loan,Partner Referral,2025-10-17,657,58164,78,Private,Gujarat
+A0358,Applicant_358,33,Mumbai,Credit Card,Facebook Ads,2025-09-15,592,89337,66,Government,Maharashtra
+A0359,Applicant_359,47,Ahmedabad,Personal Loan,Facebook Ads,2025-11-26,712,135715,66,Private,Gujarat
+A0360,Applicant_360,29,Kolkata,Credit Card,Partner Referral,2025-10-06,525,85560,93,Private,West Bengal
+A0361,Applicant_361,42,Delhi,Personal Loan,Facebook Ads,2025-05-12,844,109580,100,Private,Delhi
+A0362,Applicant_362,31,Chennai,Personal Loan,Direct Sales,2025-07-08,563,74078,67,Self-employed,Tamil Nadu
+A0363,Applicant_363,42,Pune,Education Loan,Partner Referral,2025-08-19,702,140966,82,Private,Maharashtra
+A0364,Applicant_364,26,Mumbai,Home Loan,Google Ads,2025-07-26,774,207144,79,Self-employed,Maharashtra
+A0365,Applicant_365,30,Hyderabad,Credit Card,Google Ads,2025-01-14,714,134295,100,Private,Telangana
+A0366,Applicant_366,34,Pune,Personal Loan,Organic,2025-01-10,818,225934,68,Government,Maharashtra
+A0367,Applicant_367,33,Pune,Personal Loan,Facebook Ads,2025-02-16,678,109211,95,Private,Maharashtra
+A0368,Applicant_368,46,Mumbai,Credit Card,Facebook Ads,2025-07-27,824,111421,63,Government,Maharashtra
+A0369,Applicant_369,53,Mumbai,Personal Loan,Facebook Ads,2025-02-05,622,122845,73,Self-employed,Maharashtra
+A0370,Applicant_370,55,Hyderabad,Business Loan,Partner Referral,2025-09-26,649,147613,86,Private,Telangana
+A0371,Applicant_371,45,Ahmedabad,Credit Card,Direct Sales,2025-07-07,642,225246,98,Self-employed,Gujarat
+A0372,Applicant_372,36,Mumbai,Personal Loan,Facebook Ads,2025-09-20,676,99642,88,Government,Maharashtra
+A0373,Applicant_373,32,Kolkata,Personal Loan,Google Ads,2025-05-08,704,55881,100,Private,West Bengal
+A0374,Applicant_374,51,Kolkata,Home Loan,Partner Referral,2025-06-02,732,153907,100,Private,West Bengal
+A0375,Applicant_375,28,Ahmedabad,Home Loan,Google Ads,2025-11-22,469,91780,71,Self-employed,Gujarat
+A0376,Applicant_376,35,Mumbai,Credit Card,Google Ads,2025-08-14,693,91987,100,Student/Unemployed,Maharashtra
+A0377,Applicant_377,24,Hyderabad,Credit Card,Facebook Ads,2025-09-07,738,85417,84,Private,Telangana
+A0378,Applicant_378,29,Delhi,Business Loan,Partner Referral,2025-09-20,667,98877,100,Student/Unemployed,Delhi
+A0379,Applicant_379,42,Hyderabad,Personal Loan,Google Ads,2025-01-16,731,67575,62,Private,Telangana
+A0380,Applicant_380,53,Delhi,Business Loan,Google Ads,2025-11-05,736,69572,100,Private,Delhi
+A0381,Applicant_381,49,Hyderabad,Business Loan,Partner Referral,2025-02-22,747,87413,76,Private,Telangana
+A0382,Applicant_382,31,Mumbai,Business Loan,Facebook Ads,2025-04-16,534,113113,83,Private,Maharashtra
+A0383,Applicant_383,37,Hyderabad,Personal Loan,Facebook Ads,2025-10-14,649,135176,100,Self-employed,Telangana
+A0384,Applicant_384,37,Bengaluru,Personal Loan,Facebook Ads,2025-01-27,729,151571,90,Government,Karnataka
+A0385,Applicant_385,50,Mumbai,Personal Loan,Organic,2025-04-14,725,146921,100,Government,Maharashtra
+A0386,Applicant_386,26,Mumbai,Home Loan,Google Ads,2025-02-04,763,154075,72,Private,Maharashtra
+A0387,Applicant_387,39,Hyderabad,Personal Loan,Facebook Ads,2025-08-25,591,133696,100,Private,Telangana
+A0388,Applicant_388,38,Ahmedabad,Personal Loan,Direct Sales,2025-11-20,830,80510,63,Private,Gujarat
+A0389,Applicant_389,25,Bengaluru,Business Loan,Google Ads,2025-01-18,729,187846,79,Private,Karnataka
+A0390,Applicant_390,51,Mumbai,Personal Loan,Google Ads,2025-11-19,743,75381,99,Private,Maharashtra
+A0391,Applicant_391,22,Chennai,Credit Card,Facebook Ads,2025-09-23,665,173350,100,Private,Tamil Nadu
+A0392,Applicant_392,48,Chennai,Credit Card,Organic,2025-09-04,611,142607,76,Private,Tamil Nadu
+A0393,Applicant_393,44,Pune,Business Loan,Google Ads,2025-08-04,764,124883,99,Private,Maharashtra
+A0394,Applicant_394,31,Bengaluru,Credit Card,Organic,2025-02-27,737,110120,100,Private,Karnataka
+A0395,Applicant_395,45,Ahmedabad,Personal Loan,Partner Referral,2025-12-23,711,106344,98,Government,Gujarat
+A0396,Applicant_396,55,Pune,Credit Card,Partner Referral,2025-11-20,693,55337,86,Private,Maharashtra
+A0397,Applicant_397,47,Bengaluru,Personal Loan,Facebook Ads,2025-05-06,692,138280,88,Self-employed,Karnataka
+A0398,Applicant_398,33,Delhi,Education Loan,Facebook Ads,2025-01-14,677,83165,60,Private,Delhi
+A0399,Applicant_399,47,Hyderabad,Personal Loan,Facebook Ads,2025-08-23,729,59254,64,Private,Telangana
+A0400,Applicant_400,26,Mumbai,Credit Card,Facebook Ads,2025-12-17,505,106710,100,Government,Maharashtra
+A0401,Applicant_401,34,Pune,Personal Loan,Partner Referral,2025-06-27,619,57031,88,Private,Maharashtra
+A0402,Applicant_402,45,Pune,Personal Loan,Facebook Ads,2025-12-27,654,88816,96,Self-employed,Maharashtra
+A0403,Applicant_403,49,Delhi,Home Loan,Google Ads,2025-03-19,773,104963,83,Private,Delhi
+A0404,Applicant_404,25,Ahmedabad,Credit Card,Organic,2025-12-23,745,138288,94,Student/Unemployed,Gujarat
+A0405,Applicant_405,28,Ahmedabad,Credit Card,Facebook Ads,2025-01-26,708,119242,93,Self-employed,Gujarat
+A0406,Applicant_406,25,Hyderabad,Personal Loan,Google Ads,2025-04-04,650,90502,88,Government,Telangana
+A0407,Applicant_407,49,Mumbai,Credit Card,Google Ads,2025-03-02,706,109810,69,Private,Maharashtra
+A0408,Applicant_408,50,Bengaluru,Personal Loan,Google Ads,2025-01-03,900,119552,72,Government,Karnataka
+A0409,Applicant_409,47,Bengaluru,Personal Loan,Google Ads,2025-11-02,629,63986,98,Government,Karnataka
+A0410,Applicant_410,36,Hyderabad,Credit Card,Google Ads,2025-01-04,565,176187,71,Student/Unemployed,Telangana
+A0411,Applicant_411,26,Delhi,Credit Card,Direct Sales,2025-08-16,606,138471,63,Private,Delhi
+A0412,Applicant_412,34,Pune,Home Loan,Google Ads,2025-11-15,747,71340,76,Self-employed,Maharashtra
+A0413,Applicant_413,24,Bengaluru,Personal Loan,Facebook Ads,2025-05-27,714,147872,86,Government,Karnataka
+A0414,Applicant_414,26,Chennai,Personal Loan,Direct Sales,2025-05-17,536,127043,80,Self-employed,Tamil Nadu
+A0415,Applicant_415,35,Pune,Personal Loan,Partner Referral,2025-05-04,778,94551,84,Private,Maharashtra
+A0416,Applicant_416,50,Kolkata,Credit Card,Organic,2025-11-01,638,82288,100,Private,West Bengal
+A0417,Applicant_417,39,Delhi,Home Loan,Organic,2025-11-15,478,71455,92,Private,Delhi
+A0418,Applicant_418,40,Mumbai,Credit Card,Facebook Ads,2025-10-09,714,57881,88,Private,Maharashtra
+A0419,Applicant_419,31,Kolkata,Personal Loan,Google Ads,2025-08-07,675,142789,100,Private,West Bengal
+A0420,Applicant_420,33,Hyderabad,Business Loan,Google Ads,2025-11-02,666,141517,89,Student/Unemployed,Telangana
+A0421,Applicant_421,54,Ahmedabad,Home Loan,Google Ads,2025-06-23,585,86657,94,Student/Unemployed,Gujarat
+A0422,Applicant_422,50,Mumbai,Personal Loan,Google Ads,2025-03-16,793,69601,94,Private,Maharashtra
+A0423,Applicant_423,50,Pune,Business Loan,Organic,2025-07-16,670,445519,75,Self-employed,Maharashtra
+A0424,Applicant_424,30,Kolkata,Personal Loan,Facebook Ads,2025-04-08,732,104582,100,Private,West Bengal
+A0425,Applicant_425,37,Delhi,Credit Card,Facebook Ads,2025-07-16,560,81079,99,Government,Delhi
+A0426,Applicant_426,34,Bengaluru,Business Loan,Organic,2025-05-26,647,61360,77,Self-employed,Karnataka
+A0427,Applicant_427,32,Mumbai,Business Loan,Direct Sales,2025-11-13,614,118513,67,Self-employed,Maharashtra
+A0428,Applicant_428,54,Mumbai,Business Loan,Partner Referral,2025-12-11,612,110180,100,Private,Maharashtra
+A0429,Applicant_429,48,Hyderabad,Personal Loan,Organic,2025-02-19,547,57580,84,Private,Telangana
+A0430,Applicant_430,44,Bengaluru,Home Loan,Google Ads,2025-11-25,809,141816,60,Private,Karnataka
+A0431,Applicant_431,40,Pune,Education Loan,Facebook Ads,2025-05-03,726,127528,100,Private,Maharashtra
+A0432,Applicant_432,30,Chennai,Credit Card,Organic,2025-12-26,653,141371,97,Private,Tamil Nadu
+A0433,Applicant_433,26,Pune,Credit Card,Partner Referral,2025-01-01,624,136810,100,Private,Maharashtra
+A0434,Applicant_434,25,Bengaluru,Home Loan,Partner Referral,2025-09-20,632,130962,65,Student/Unemployed,Karnataka
+A0435,Applicant_435,45,Bengaluru,Education Loan,Google Ads,2025-05-24,719,116615,80,Private,Karnataka
+A0436,Applicant_436,22,Ahmedabad,Education Loan,Facebook Ads,2025-01-13,551,71395,61,Government,Gujarat
+A0437,Applicant_437,42,Mumbai,Personal Loan,Google Ads,2025-06-05,759,89778,93,Government,Maharashtra
+A0438,Applicant_438,34,Hyderabad,Personal Loan,Partner Referral,2025-04-26,664,84437,80,Private,Telangana
+A0439,Applicant_439,55,Kolkata,Personal Loan,Google Ads,2025-03-07,762,106336,99,Government,West Bengal
+A0440,Applicant_440,50,Pune,Credit Card,Facebook Ads,2025-08-26,654,75990,61,Private,Maharashtra
+A0441,Applicant_441,34,Kolkata,Personal Loan,Facebook Ads,2025-08-13,669,86818,100,Student/Unemployed,West Bengal
+A0442,Applicant_442,24,Bengaluru,Personal Loan,Direct Sales,2025-12-16,760,104602,96,Private,Karnataka
+A0443,Applicant_443,41,Ahmedabad,Credit Card,Google Ads,2025-01-17,664,22310,85,Self-employed,Gujarat
+A0444,Applicant_444,36,Hyderabad,Business Loan,Organic,2025-03-06,672,109585,99,Private,Telangana
+A0445,Applicant_445,46,Ahmedabad,Personal Loan,Partner Referral,2025-09-10,573,156596,94,Student/Unemployed,Gujarat
+A0446,Applicant_446,52,Chennai,Credit Card,Google Ads,2025-09-11,613,61916,100,Private,Tamil Nadu
+A0447,Applicant_447,53,Kolkata,Home Loan,Organic,2025-07-13,598,70965,83,Self-employed,West Bengal
+A0448,Applicant_448,46,Mumbai,Credit Card,Facebook Ads,2025-05-19,660,81754,91,Self-employed,Maharashtra
+A0449,Applicant_449,42,Ahmedabad,Personal Loan,Partner Referral,2025-06-14,668,81274,86,Government,Gujarat
+A0450,Applicant_450,39,Kolkata,Home Loan,Partner Referral,2025-04-22,634,40105,61,Private,West Bengal
+A0451,Applicant_451,36,Chennai,Personal Loan,Organic,2025-01-19,703,113671,79,Government,Tamil Nadu
+A0452,Applicant_452,49,Kolkata,Personal Loan,Direct Sales,2025-07-15,775,66245,75,Private,West Bengal
+A0453,Applicant_453,52,Kolkata,Personal Loan,Organic,2025-04-05,733,101554,80,Private,West Bengal
+A0454,Applicant_454,48,Bengaluru,Credit Card,Direct Sales,2025-03-06,782,137326,92,Government,Karnataka
+A0455,Applicant_455,41,Chennai,Credit Card,Organic,2025-11-10,779,106710,100,Self-employed,Tamil Nadu
+A0456,Applicant_456,22,Bengaluru,Education Loan,Facebook Ads,2025-11-11,682,126989,76,Student/Unemployed,Karnataka
+A0457,Applicant_457,50,Chennai,Business Loan,Direct Sales,2025-07-07,789,99133,70,Government,Tamil Nadu
+A0458,Applicant_458,27,Pune,Business Loan,Google Ads,2025-09-03,629,115786,93,Student/Unemployed,Maharashtra
+A0459,Applicant_459,31,Ahmedabad,Credit Card,Organic,2025-10-25,704,64208,72,Private,Gujarat
+A0460,Applicant_460,28,Hyderabad,Personal Loan,Google Ads,2025-12-04,601,83582,92,Private,Telangana
+A0461,Applicant_461,33,Mumbai,Personal Loan,Partner Referral,2025-12-09,648,119846,96,Self-employed,Maharashtra
+A0462,Applicant_462,53,Ahmedabad,Personal Loan,Direct Sales,2025-10-05,724,72335,90,Government,Gujarat
+A0463,Applicant_463,34,Mumbai,Business Loan,Facebook Ads,2025-09-17,597,59700,81,Self-employed,Maharashtra
+A0464,Applicant_464,40,Chennai,Business Loan,Facebook Ads,2025-10-22,608,103308,60,Government,Tamil Nadu
+A0465,Applicant_465,25,Kolkata,Credit Card,Facebook Ads,2025-04-12,740,106320,72,Self-employed,West Bengal
+A0466,Applicant_466,50,Delhi,Credit Card,Organic,2025-10-21,705,59210,90,Private,Delhi
+A0467,Applicant_467,54,Kolkata,Personal Loan,Google Ads,2025-05-07,747,112064,85,Private,West Bengal
+A0468,Applicant_468,37,Mumbai,Personal Loan,Google Ads,2025-01-11,704,95728,74,Self-employed,Maharashtra
+A0469,Applicant_469,29,Pune,Credit Card,Facebook Ads,2025-02-20,707,99132,85,Private,Maharashtra
+A0470,Applicant_470,43,Hyderabad,Business Loan,Facebook Ads,2025-11-05,667,164749,93,Private,Telangana
+A0471,Applicant_471,53,Hyderabad,Personal Loan,Google Ads,2025-02-13,641,107417,67,Private,Telangana
+A0472,Applicant_472,50,Delhi,Credit Card,Google Ads,2025-12-27,619,121541,74,Private,Delhi
+A0473,Applicant_473,28,Kolkata,Personal Loan,Google Ads,2025-05-23,641,114033,70,Government,West Bengal
+A0474,Applicant_474,23,Pune,Home Loan,Organic,2025-09-27,689,69943,100,Private,Maharashtra
+A0475,Applicant_475,24,Bengaluru,Personal Loan,Partner Referral,2025-04-27,876,82391,84,Private,Karnataka
+A0476,Applicant_476,27,Chennai,Credit Card,Partner Referral,2025-05-28,723,126560,78,Student/Unemployed,Tamil Nadu
+A0477,Applicant_477,54,Mumbai,Personal Loan,Google Ads,2025-09-11,582,111341,79,Student/Unemployed,Maharashtra
+A0478,Applicant_478,49,Kolkata,Credit Card,Partner Referral,2025-05-04,633,71464,90,Government,West Bengal
+A0479,Applicant_479,32,Pune,Business Loan,Google Ads,2025-10-23,643,428361,93,Self-employed,Maharashtra
+A0480,Applicant_480,47,Pune,Personal Loan,Facebook Ads,2025-09-27,722,75223,100,Self-employed,Maharashtra
+A0481,Applicant_481,45,Mumbai,Credit Card,Google Ads,2025-06-19,677,139001,91,Private,Maharashtra
+A0482,Applicant_482,24,Delhi,Personal Loan,Organic,2025-06-06,786,116533,84,Student/Unemployed,Delhi
+A0483,Applicant_483,55,Ahmedabad,Personal Loan,Organic,2025-08-01,643,125054,70,Student/Unemployed,Gujarat
+A0484,Applicant_484,50,Ahmedabad,Personal Loan,Partner Referral,2025-09-12,607,64555,64,Private,Gujarat
+A0485,Applicant_485,29,Kolkata,Personal Loan,Partner Referral,2025-02-20,808,65527,100,Private,West Bengal
+A0486,Applicant_486,50,Kolkata,Personal Loan,Partner Referral,2025-03-10,707,224674,62,Self-employed,West Bengal
+A0487,Applicant_487,26,Bengaluru,Credit Card,Facebook Ads,2025-04-23,756,47609,98,Government,Karnataka
+A0488,Applicant_488,50,Pune,Personal Loan,Organic,2025-06-15,748,63020,80,Private,Maharashtra
+A0489,Applicant_489,38,Ahmedabad,Credit Card,Google Ads,2025-06-16,619,145537,78,Student/Unemployed,Gujarat
+A0490,Applicant_490,36,Ahmedabad,Credit Card,Direct Sales,2025-09-16,771,145543,97,Government,Gujarat
+A0491,Applicant_491,49,Kolkata,Credit Card,Organic,2025-06-02,880,175108,74,Private,West Bengal
+A0492,Applicant_492,52,Hyderabad,Personal Loan,Google Ads,2025-04-28,747,100659,85,Private,Telangana
+A0493,Applicant_493,35,Bengaluru,Credit Card,Google Ads,2025-07-02,744,235693,74,Private,Karnataka
+A0494,Applicant_494,49,Chennai,Personal Loan,Google Ads,2025-07-17,722,93074,97,Private,Tamil Nadu
+A0495,Applicant_495,38,Pune,Credit Card,Google Ads,2025-08-01,587,91494,91,Private,Maharashtra
+A0496,Applicant_496,50,Bengaluru,Personal Loan,Partner Referral,2025-12-28,787,166237,100,Private,Karnataka
+A0497,Applicant_497,25,Pune,Business Loan,Facebook Ads,2025-06-19,753,75944,92,Student/Unemployed,Maharashtra
+A0498,Applicant_498,47,Ahmedabad,Home Loan,Organic,2025-04-07,714,80856,100,Self-employed,Gujarat
+A0499,Applicant_499,25,Delhi,Home Loan,Facebook Ads,2025-05-24,552,122452,99,Private,Delhi
+A0500,Applicant_500,51,Delhi,Personal Loan,Organic,2025-06-24,537,90502,100,Self-employed,Delhi
